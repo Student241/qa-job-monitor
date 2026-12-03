@@ -1,0 +1,65 @@
+{
+  "id": "automation-qa",
+  "order": 3,
+  "name": "🤖 Automation QA / SDET",
+  "color": "#9333ea",
+  "description": "SDET / Automation Engineer, Selenium/Cypress/Playwright",
+  "keywords": [
+    "automation qa", "test automation", "sdet", "automation engineer",
+    "qa automation", "automation tester", "cypress engineer",
+    "selenium engineer", "playwright engineer",
+    "tester automatyzujący", "automatyzacja testów"
+  ],
+  "sourceOverrides": {
+    "djinni": [
+      { "type": "category", "primary_keyword": "QA+Engineer" },
+      { "type": "text", "keywords": "Automation+QA" },
+      { "type": "text", "keywords": "SDET" },
+      { "type": "text", "keywords": "Test+Automation" }
+    ],
+    "dou": [
+      "https://jobs.dou.ua/vacancies/?category=QA&remote",
+      "https://jobs.dou.ua/vacancies/?search=SDET&remote",
+      "https://jobs.dou.ua/vacancies/?search=automation+qa&remote"
+    ],
+    "nofluffjobs": [
+      "category%3Dtesting",
+      "requirement%3Dselenium",
+      "requirement%3Dcypress"
+    ]
+  },
+  "titleMustMatch": [
+    "qa", "qc", "quality", "tester", "testing", "automation", "sdet",
+    "тестувальник", "tester automatyzujący"
+  ],
+  "salaryExpectation": { "minUsd": 3000, "goodUsd": 5000, "dreamUsd": 7000 },
+  "titlePreferred": [
+    "automation qa", "qa automation", "sdet", "automation engineer",
+    "test automation", "selenium", "cypress", "playwright"
+  ],
+  "preferred": [
+    "fintech", "banking", "saas", "remote", "b2b", "senior",
+    "ci/cd", "agile", "english", "international"
+  ],
+  "skillsHave": [
+    "selenium", "cypress", "playwright", "webdriverio", "appium",
+    "pytest", "junit", "testng",
+    "javascript", "typescript", "python", "java",
+    "git", "jenkins", "github actions", "docker",
+    "rest api", "postman", "allure", "jira",
+    "agile", "scrum"
+  ],
+  "skillsMissing": [
+    "embedded", "fpga", "hardware",
+    "data scientist", "ml engineer"
+  ],
+  "wrongRoles": [
+    "devops engineer", "backend developer", "frontend developer",
+    "data engineer", "data scientist", "ml engineer",
+    "junior qa", "stażysta", "intern",
+    "embedded", "fpga"
+  ],
+  "automationThreshold": 99,
+  "automationTools": [],
+  "defaultMinusFilters": ["junior", "embedded"]
+}

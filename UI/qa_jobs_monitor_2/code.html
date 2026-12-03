@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="uk"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-bright": "#31394d", "on-tertiary-container": "#613b00", "inverse-surface": "#dae2fd", "on-secondary-fixed": "#002113", "on-primary-fixed": "#001e2c", "tertiary-fixed-dim": "#ffb95f", "surface-container": "#171f33", "on-surface": "#dae2fd", "surface-container-high": "#222a3d", "surface": "#0b1326", "on-surface-variant": "#bdc8d1", "on-primary-fixed-variant": "#004c69", "surface-container-highest": "#2d3449", "on-secondary-container": "#00311f", "outline-variant": "#3e484f", "on-primary": "#00354a", "primary": "#8ed5ff", "tertiary-fixed": "#ffddb8", "surface-tint": "#7bd0ff", "secondary-container": "#00a572", "on-tertiary": "#472a00", "on-secondary": "#003824", "error-container": "#93000a", "surface-dim": "#0b1326", "tertiary-container": "#f59e0b", "on-tertiary-fixed-variant": "#653e00", "surface-container-low": "#131b2e", "on-secondary-fixed-variant": "#005236", "on-error": "#690005", "tertiary": "#ffc174", "surface-variant": "#2d3449", "inverse-on-surface": "#283044", "secondary": "#4edea3", "primary-fixed": "#c4e7ff", "surface-container-lowest": "#060e20", "secondary-fixed-dim": "#4edea3", "primary-container": "#38bdf8", "inverse-primary": "#00668a", "error": "#ffb4ab", "on-background": "#dae2fd", "primary-fixed-dim": "#7bd0ff", "on-tertiary-fixed": "#2a1700", "background": "#0b1326", "outline": "#87929a", "secondary-fixed": "#6ffbbe", "on-primary-container": "#004965", "on-error-container": "#ffdad6" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-xs": "0.25rem", "margin": "1.25rem", "gutter": "0.75rem", "space-lg": "1.25rem", "space-2xs": "0.125rem", "space-2xl": "2.5rem", "space-md": "0.75rem", "space-xl": "1.75rem", "space-sm": "0.5rem" }, "fontFamily": { "display-lg": [ "Geist" ], "stat-metric": [ "JetBrains Mono" ], "headline-sm": [ "Geist" ], "label-code": [ "JetBrains Mono" ], "body-sm": [ "Geist" ], "headline-md": [ "Geist" ], "label-tag": [ "Geist" ], "body-md": [ "Geist" ] }, "fontSize": { "display-lg": [ "30px", { "lineHeight": "38px", "letterSpacing": "-0.03em", "fontWeight": "600" } ], "stat-metric": [ "22px", { "lineHeight": "26px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "headline-sm": [ "16px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "label-code": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" } ], "body-sm": [ "12px", { "lineHeight": "16px", "fontWeight": "400" } ], "headline-md": [ "20px", { "lineHeight": "28px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "label-tag": [ "11px", { "lineHeight": "14px", "fontWeight": "500" } ], "body-md": [ "13px", { "lineHeight": "18px", "fontWeight": "400" } ] } } } };</script></head><body class="bg-background font-body-md text-on-surface antialiased min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.25)]"><div class="h-20 w-full px-margin flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-sm"><div class="w-2.5 h-2.5 rounded-full bg-secondary shadow-[0_0_8px_rgba(78,222,163,0.6)] animate-pulse"></div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[20px]">radar</span><span class="font-headline-sm text-headline-sm tracking-tight text-on-surface">QA Jobs Monitor</span></div><div class="flex items-center gap-space-xs font-label-code text-label-code text-on-surface-variant"><span class="text-primary">Petro Antonov</span><span>•</span><span>07.10.2026, 17:43:04</span><span>•</span><span class="text-on-surface font-semibold">1247 вакансій</span><span class="text-outline">(вилучено дублів: 1087)</span></div></div></div><nav class="hidden xl:flex items-center gap-space-xs ml-space-md p-space-2xs bg-surface-container-low rounded-xl" data-active-classes="bg-surface-container-high text-primary font-semibold"><a class="px-space-md py-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-body-sm text-body-sm" data-path="vacancies-table" href="#">Вакансії (Таблиця)</a><a aria-current="page" class="px-space-md py-space-xs transition-colors rounded-lg bg-surface-container-high text-primary font-semibold" data-path="scanner-settings-profiles" href="#">Налаштування сканнера (Профілі)</a><a class="px-space-md py-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-body-sm text-body-sm" data-path="viewed-archive" href="#">Переглянуті</a><a class="px-space-md py-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-body-sm text-body-sm" data-path="applied-pipeline" href="#">Подані</a><a class="px-space-md py-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-body-sm text-body-sm" data-path="saved-later" href="#">Пізніше</a></nav></div><div class="flex items-center gap-space-sm"><div class="hidden md:flex items-center gap-space-xs"><div class="flex items-center gap-space-xs px-space-sm py-space-2xs rounded-lg bg-surface-container-low text-on-surface-variant font-label-code text-label-code"><span class="material-symbols-outlined text-[14px]">visibility</span><span>Переглянуті: 428</span></div><div class="flex items-center gap-space-xs px-space-sm py-space-2xs rounded-lg bg-secondary-container/20 text-secondary font-label-code text-label-code"><span class="material-symbols-outlined text-[14px]">check_circle</span><span>Подані (0)</span></div><div class="flex items-center gap-space-xs px-space-sm py-space-2xs rounded-lg bg-tertiary-container/20 text-tertiary font-label-code text-label-code"><span class="material-symbols-outlined text-[14px]">star</span><span>Пізніше (14)</span></div></div><button class="flex items-center gap-space-xs px-space-md py-space-xs bg-primary text-on-primary rounded-xl font-label-tag text-label-tag font-semibold shadow-[0_0_12px_rgba(56,189,248,0.25)] hover:bg-primary-container hover:text-on-primary-container transition-all"><span class="material-symbols-outlined text-[16px]">sync</span><span>Синхронізувати все</span></button><div class="flex items-center gap-space-xs pl-space-xs"><button class="w-8 h-8 rounded-xl bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[18px]">tune</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-20 bg-background"><div class="flex flex-col w-full">
+<div class="w-full px-margin py-space-xl max-w-7xl mx-auto flex flex-col gap-space-xl">
+<!-- Top Breadcrumb / Status Banner -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md pb-space-xs">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[24px]">tune</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-md text-headline-md text-on-surface">Новий скан</span>
+<span class="px-space-xs py-0.5 rounded bg-secondary-container/20 text-secondary font-label-code text-label-code font-semibold">Active Engine</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Конфігурація мультиплатформного пошукового демона та пресетів фільтрації</span>
+</div>
+</div>
+<!-- Quick Metrics Ribbon -->
+<div class="flex items-center gap-space-xs bg-surface-container-low p-space-xs rounded-xl shadow-sm self-start md:self-auto">
+<div class="px-space-md py-space-xs flex flex-col">
+<span class="font-label-code text-label-code text-outline">АКТИВНИХ ДЖЕРЕЛ</span>
+<span class="font-stat-metric text-stat-metric text-primary">8 / 12</span>
+</div>
+<div class="w-px h-8 bg-surface-bright"></div>
+<div class="px-space-md py-space-xs flex flex-col">
+<span class="font-label-code text-label-code text-outline">EST. ЧАС РАНУ</span>
+<span class="font-stat-metric text-stat-metric text-secondary">~10 хв</span>
+</div>
+<div class="w-px h-8 bg-surface-bright"></div>
+<div class="px-space-md py-space-xs flex flex-col">
+<span class="font-label-code text-label-code text-outline">ПРОФІЛІ</span>
+<span class="font-stat-metric text-stat-metric text-on-surface">2 обрано</span>
+</div>
+</div>
+</div>
+<!-- Section 1: Profiles Header -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">badge</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Які профілі шукати?</h2>
+<span class="font-label-code text-label-code text-on-surface-variant bg-surface-container px-space-xs py-0.5 rounded">Всього: 5</span>
+</div>
+<button class="flex items-center gap-space-xs px-space-md py-space-xs rounded-xl bg-surface-container-high hover:bg-surface-bright text-primary font-label-tag text-label-tag transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+<span>+ Новий профіль</span>
+</button>
+</div>
+<!-- Active Profile Card (Senior Manual QA - Expanded) -->
+<div class="bg-surface-container-low rounded-xl p-space-lg shadow-md flex flex-col gap-space-lg">
+<!-- Card Header -->
+<div class="flex items-center justify-between gap-space-md pb-space-sm">
+<div class="flex items-center gap-space-sm flex-1 min-w-0">
+<label class="relative flex items-center justify-center cursor-pointer">
+<input checked="" class="peer sr-only" type="checkbox"/>
+<div class="w-5 h-5 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary transition-all shadow-inner">
+<span class="material-symbols-outlined text-[16px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+</label>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate">Senior Manual QA</span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Senior/Lead Manual QA, 5+ років, Warsaw/Remote</span>
+</div>
+</div>
+<button class="flex items-center gap-space-xs px-space-md py-space-xs bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface rounded-lg font-label-code text-label-code transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">expand_less</span>
+<span>Згорнути</span>
+</button>
+</div>
+<!-- General Meta Inputs -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md">
+<div class="md:col-span-8 flex flex-col gap-space-2xs">
+<label class="font-label-code text-label-code text-outline uppercase tracking-wider">Назва</label>
+<div class="flex items-center bg-surface-container-lowest rounded-lg px-space-md py-space-xs shadow-inner">
+<input class="w-full bg-transparent text-on-surface font-body-md text-body-md focus:outline-none" type="text" value="Senior Manual QA"/>
+</div>
+</div>
+<div class="md:col-span-4 flex flex-col gap-space-2xs">
+<label class="font-label-code text-label-code text-outline uppercase tracking-wider">Колір</label>
+<div class="flex items-center justify-between bg-surface-container-lowest rounded-lg px-space-md py-space-xs shadow-inner">
+<div class="flex items-center gap-space-xs">
+<div class="w-4 h-4 rounded-full bg-secondary shadow-[0_0_6px_rgba(78,222,163,0.5)]"></div>
+<span class="font-label-code text-label-code text-secondary font-semibold">#4edea3 (Зелений)</span>
+</div>
+<span class="material-symbols-outlined text-outline text-[16px] cursor-pointer">palette</span>
+</div>
+</div>
+<div class="md:col-span-12 flex flex-col gap-space-2xs">
+<label class="font-label-code text-label-code text-outline uppercase tracking-wider">Опис</label>
+<div class="flex items-center bg-surface-container-lowest rounded-lg px-space-md py-space-xs shadow-inner">
+<input class="w-full bg-transparent text-on-surface font-body-md text-body-md focus:outline-none" type="text" value="Senior/Lead manual QA, 5+ років, Warsaw/Remote"/>
+</div>
+</div>
+</div>
+<!-- Tag Fields Grid -->
+<div class="flex flex-col gap-space-md">
+<!-- 1: Ключові слова пошуку -->
+<div class="flex flex-col gap-space-xs bg-surface-container/60 p-space-md rounded-xl">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-label-code text-primary uppercase tracking-wider font-semibold">Ключові слова пошуку</span>
+<span class="font-label-code text-label-code text-outline">13 тегів</span>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">qa engineer <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">qa lead <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">manual qa <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">quality assurance <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">test lead <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">senior qa <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">qa manager <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">qa specialist <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">тестувальник <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">тестировщик <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">tester oprogramowania <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">tester manualny <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">inżynier testów <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<input class="bg-transparent text-on-surface placeholder:text-outline font-label-code text-label-code focus:outline-none px-space-xs py-space-2xs" placeholder="+ додати, Enter" type="text"/>
+</div>
+</div>
+<!-- 2: Назва вакансії повинна містити -->
+<div class="flex flex-col gap-space-xs bg-surface-container/60 p-space-md rounded-xl">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-label-code text-primary uppercase tracking-wider font-semibold">Назва вакансії повинна містити (хоч одне)</span>
+<span class="font-label-code text-label-code text-outline">12 тегів</span>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">qa <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">qc <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">quality <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">tester <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">testing <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">тестувальник <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">тестировщик <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">tester oprogramowania <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">inżynier testów <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">kontrola jakości <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">zapewnienie jakości <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">quality control <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<input class="bg-transparent text-on-surface placeholder:text-outline font-label-code text-label-code focus:outline-none px-space-xs py-space-2xs" placeholder="+ додати, Enter" type="text"/>
+</div>
+</div>
+<!-- 3: Бажані слова в назві -->
+<div class="flex flex-col gap-space-xs bg-surface-container/60 p-space-md rounded-xl">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-label-code text-secondary uppercase tracking-wider font-semibold">Бажані слова в назві (бонус до скору)</span>
+<span class="font-label-code text-label-code text-outline">8 тегів</span>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">senior qa <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">qa lead <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">lead qa <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">manual qa <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">qa engineer <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">test lead <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">qa manager <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">principal qa <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<input class="bg-transparent text-on-surface placeholder:text-outline font-label-code text-label-code focus:outline-none px-space-xs py-space-2xs" placeholder="+ додати, Enter" type="text"/>
+</div>
+</div>
+<!-- 4: Бажані домени/умови -->
+<div class="flex flex-col gap-space-xs bg-surface-container/60 p-space-md rounded-xl">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-label-code text-on-surface uppercase tracking-wider font-semibold">Бажані домени/умови (fintech, remote, b2b...)</span>
+<span class="font-label-code text-label-code text-outline">16 тегів</span>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-on-surface font-label-code text-label-code">fintech <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-on-surface font-label-code text-label-code">banking <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-on-surface font-label-code text-label-code">insurance <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-on-surface font-label-code text-label-code">risk management <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-on-surface font-label-code text-label-code">financial <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-on-surface font-label-code text-label-code">logistics <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-on-surface font-label-code text-label-code">payments <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-on-surface font-label-code text-label-code">trading <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-on-surface font-label-code text-label-code">remote <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-on-surface font-label-code text-label-code">b2b <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-on-surface font-label-code text-label-code">fully remote <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-on-surface font-label-code text-label-code">senior <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-on-surface font-label-code text-label-code">lead <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-on-surface font-label-code text-label-code">english <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-on-surface font-label-code text-label-code">international <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-on-surface font-label-code text-label-code">agile <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-on-surface font-label-code text-label-code">scrum <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<input class="bg-transparent text-on-surface placeholder:text-outline font-label-code text-label-code focus:outline-none px-space-xs py-space-2xs" placeholder="+ додати, Enter" type="text"/>
+</div>
+</div>
+<!-- 5: Навички 'маю' (бонус) -->
+<div class="flex flex-col gap-space-xs bg-surface-container/60 p-space-md rounded-xl">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-label-code text-secondary uppercase tracking-wider font-semibold">Навички 'маю' (бонус)</span>
+<span class="font-label-code text-label-code text-outline">28 тегів</span>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">manual <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">functional <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">regression <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">smoke <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">exploratory <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">integration <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">accessibility <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">uat <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">risk-based <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">black-box <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">test strategy <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">test plan <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">test case <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">jira <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">confluence <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">testrail <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">testlink <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">zephyr <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">xray <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">git <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">sql <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">postman <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">swagger <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">rest api <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">api testing <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">kanban <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">sdlc <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">stlc <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-secondary-container/20 text-secondary font-label-code text-label-code">mentor <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<input class="bg-transparent text-on-surface placeholder:text-outline font-label-code text-label-code focus:outline-none px-space-xs py-space-2xs" placeholder="+ додати, Enter" type="text"/>
+</div>
+</div>
+<!-- 6: Навички 'не мої' (штраф) -->
+<div class="flex flex-col gap-space-xs bg-surface-container/60 p-space-md rounded-xl">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-label-code text-tertiary uppercase tracking-wider font-semibold">Навички 'не мої' (штраф)</span>
+<span class="font-label-code text-label-code text-outline">11 тегів</span>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-tertiary-container/20 text-tertiary font-label-code text-label-code">python developer <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-tertiary-container/20 text-tertiary font-label-code text-label-code">javascript developer <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-tertiary-container/20 text-tertiary font-label-code text-label-code">java developer <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-tertiary-container/20 text-tertiary font-label-code text-label-code">react developer <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-tertiary-container/20 text-tertiary font-label-code text-label-code">angular developer <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-tertiary-container/20 text-tertiary font-label-code text-label-code">backend developer <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-tertiary-container/20 text-tertiary font-label-code text-label-code">docker <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-tertiary-container/20 text-tertiary font-label-code text-label-code">kubernetes <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-tertiary-container/20 text-tertiary font-label-code text-label-code">terraform <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-tertiary-container/20 text-tertiary font-label-code text-label-code">embedded <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-tertiary-container/20 text-tertiary font-label-code text-label-code">fpga <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<input class="bg-transparent text-on-surface placeholder:text-outline font-label-code text-label-code focus:outline-none px-space-xs py-space-2xs" placeholder="+ додати, Enter" type="text"/>
+</div>
+</div>
+<!-- 7: Хибна роль — deal-breaker -->
+<div class="flex flex-col gap-space-xs bg-surface-container/60 p-space-md rounded-xl">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-label-code text-error uppercase tracking-wider font-semibold">Хибна роль — deal-breaker</span>
+<span class="font-label-code text-label-code text-outline">13 тегів</span>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-error-container/20 text-error font-label-code text-label-code">automation engineer <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-error-container/20 text-error font-label-code text-label-code">sdet <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-error-container/20 text-error font-label-code text-label-code">developer in test <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-error-container/20 text-error font-label-code text-label-code">devops engineer <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-error-container/20 text-error font-label-code text-label-code">backend developer <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-error-container/20 text-error font-label-code text-label-code">frontend developer <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-error-container/20 text-error font-label-code text-label-code">data engineer <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-error-container/20 text-error font-label-code text-label-code">data scientist <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-error-container/20 text-error font-label-code text-label-code">ml engineer <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-error-container/20 text-error font-label-code text-label-code">junior qa <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-error-container/20 text-error font-label-code text-label-code">stażysta <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-error-container/20 text-error font-label-code text-label-code">trainee <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-error-container/20 text-error font-label-code text-label-code">intern <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<input class="bg-transparent text-on-surface placeholder:text-outline font-label-code text-label-code focus:outline-none px-space-xs py-space-2xs" placeholder="+ додати, Enter" type="text"/>
+</div>
+</div>
+<!-- 8: Automation-інструменти -->
+<div class="flex flex-col gap-space-xs bg-surface-container/60 p-space-md rounded-xl">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-label-code text-primary uppercase tracking-wider font-semibold">Automation-інструменти</span>
+<span class="font-label-code text-label-code text-outline">16 тегів</span>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">selenium <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">cypress <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">playwright <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">webdriverio <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">appium <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">robot framework <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">katalon <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">testcomplete <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">ranorex <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">pytest <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">junit <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">testng <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">k6 <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">jmeter <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-primary font-label-code text-label-code">gatling <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<input class="bg-transparent text-on-surface placeholder:text-outline font-label-code text-label-code focus:outline-none px-space-xs py-space-2xs" placeholder="+ додати, Enter" type="text"/>
+</div>
+</div>
+<!-- 9: Мінус-слова за замовчуванням -->
+<div class="flex flex-col gap-space-xs bg-surface-container/60 p-space-md rounded-xl">
+<div class="flex items-center justify-between">
+<span class="font-label-code text-label-code text-outline uppercase tracking-wider font-semibold">Мінус-слова за замовчуванням</span>
+<span class="font-label-code text-label-code text-outline">2 теги</span>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-outline-variant font-label-code text-label-code">junior <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded bg-surface-container-high text-outline-variant font-label-code text-label-code">embedded <span class="cursor-pointer text-outline hover:text-on-surface">×</span></span>
+<input class="bg-transparent text-on-surface placeholder:text-outline font-label-code text-label-code focus:outline-none px-space-xs py-space-2xs" placeholder="+ додати, Enter" type="text"/>
+</div>
+</div>
+</div>
+<!-- Salary & Tooling Threshold Controls -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-md bg-surface-container-lowest p-space-md rounded-xl">
+<div class="flex flex-col gap-space-2xs">
+<label class="font-label-code text-label-code text-outline">Мін. зарплата $</label>
+<div class="flex items-center bg-surface-container px-space-md py-space-xs rounded-lg">
+<input class="w-full bg-transparent font-stat-metric text-headline-sm text-on-surface focus:outline-none" type="number" value="2500"/>
+</div>
+</div>
+<div class="flex flex-col gap-space-2xs">
+<label class="font-label-code text-label-code text-outline">Добра $</label>
+<div class="flex items-center bg-surface-container px-space-md py-space-xs rounded-lg">
+<input class="w-full bg-transparent font-stat-metric text-headline-sm text-secondary focus:outline-none" type="number" value="4000"/>
+</div>
+</div>
+<div class="flex flex-col gap-space-2xs">
+<label class="font-label-code text-label-code text-outline">Мрія $</label>
+<div class="flex items-center bg-surface-container px-space-md py-space-xs rounded-lg">
+<input class="w-full bg-transparent font-stat-metric text-headline-sm text-primary focus:outline-none" type="number" value="5500"/>
+</div>
+</div>
+<div class="flex flex-col gap-space-2xs">
+<label class="font-label-code text-label-code text-outline">Поріг automation-тулів</label>
+<div class="flex items-center bg-surface-container px-space-md py-space-xs rounded-lg">
+<input class="w-full bg-transparent font-stat-metric text-headline-sm text-tertiary focus:outline-none" type="number" value="3"/>
+</div>
+</div>
+</div>
+<!-- Source Overrides JSON Warning Link -->
+<div class="flex items-center gap-space-xs px-space-md py-space-xs bg-surface-container/50 rounded-lg text-on-surface-variant font-label-code text-label-code cursor-pointer hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[16px] text-primary">code</span>
+<span>► Розширено: sourceOverrides (технічні запити під кожен сайт — поки тільки перегляд, редагування вручну в profiles/data/*.json)</span>
+</div>
+<!-- Profile Bottom Actions -->
+<div class="flex items-center justify-between pt-space-xs border-t border-surface-bright">
+<button class="flex items-center gap-space-xs px-space-md py-space-xs rounded-xl bg-error-container/10 hover:bg-error-container/20 text-error font-label-tag text-label-tag transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">delete</span>
+<span>Видалити профіль</span>
+</button>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-md py-space-xs rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-tag text-label-tag transition-colors" type="button">
+            Скасувати
+          </button>
+<button class="flex items-center gap-space-xs px-space-lg py-space-xs rounded-xl bg-primary text-on-primary font-label-tag text-label-tag font-semibold shadow-md hover:bg-primary-container hover:text-on-primary-container transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">save</span>
+<span>Зберегти</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Section 2: Collapsed Profiles List -->
+<div class="flex flex-col gap-space-xs">
+<!-- Profile 2: Middle Manual QA -->
+<div class="flex items-center justify-between bg-surface-container-low hover:bg-surface-container p-space-md rounded-xl shadow-sm transition-colors">
+<div class="flex items-center gap-space-md min-w-0">
+<label class="relative flex items-center justify-center cursor-pointer">
+<input checked="" class="peer sr-only" type="checkbox"/>
+<div class="w-5 h-5 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary transition-all">
+<span class="material-symbols-outlined text-[16px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+</label>
+<div class="w-2.5 h-2.5 rounded-full bg-secondary"></div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate">Middle Manual QA</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Middle manual QA, 2-4 роки, Remote/Hybrid</span>
+</div>
+</div>
+<button class="flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant font-label-code text-label-code transition-colors" type="button">
+<span class="material-symbols-outlined text-[14px]">tune</span>
+<span>Деталі</span>
+</button>
+</div>
+<!-- Profile 3: Automation QA / SDET -->
+<div class="flex items-center justify-between bg-surface-container-low hover:bg-surface-container p-space-md rounded-xl shadow-sm transition-colors">
+<div class="flex items-center gap-space-md min-w-0">
+<label class="relative flex items-center justify-center cursor-pointer">
+<input class="peer sr-only" type="checkbox"/>
+<div class="w-5 h-5 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary transition-all">
+<span class="material-symbols-outlined text-[16px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+</label>
+<div class="w-2.5 h-2.5 rounded-full bg-outline"></div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate">Automation QA / SDET</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">SDET / Automation Engineer, Selenium/Cypress/Playwright</span>
+</div>
+</div>
+<button class="flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant font-label-code text-label-code transition-colors" type="button">
+<span class="material-symbols-outlined text-[14px]">tune</span>
+<span>Деталі</span>
+</button>
+</div>
+<!-- Profile 4: Content Creator -->
+<div class="flex items-center justify-between bg-surface-container-low hover:bg-surface-container p-space-md rounded-xl shadow-sm transition-colors">
+<div class="flex items-center gap-space-md min-w-0">
+<label class="relative flex items-center justify-center cursor-pointer">
+<input class="peer sr-only" type="checkbox"/>
+<div class="w-5 h-5 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary transition-all">
+<span class="material-symbols-outlined text-[16px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+</label>
+<div class="w-2.5 h-2.5 rounded-full bg-outline"></div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate">Content Creator</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Content Creator / Technical Writer / Copywriter в IT</span>
+</div>
+</div>
+<button class="flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant font-label-code text-label-code transition-colors" type="button">
+<span class="material-symbols-outlined text-[14px]">tune</span>
+<span>Деталі</span>
+</button>
+</div>
+<!-- Profile 5: AI / LLM Jobs -->
+<div class="flex items-center justify-between bg-surface-container-low hover:bg-surface-container p-space-md rounded-xl shadow-sm transition-colors">
+<div class="flex items-center gap-space-md min-w-0">
+<label class="relative flex items-center justify-center cursor-pointer">
+<input class="peer sr-only" type="checkbox"/>
+<div class="w-5 h-5 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary transition-all">
+<span class="material-symbols-outlined text-[16px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+</label>
+<div class="w-2.5 h-2.5 rounded-full bg-outline"></div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate">AI / LLM Jobs</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Prompt Engineer, AI QA, LLM Engineer, AI Product</span>
+</div>
+</div>
+<button class="flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant font-label-code text-label-code transition-colors" type="button">
+<span class="material-symbols-outlined text-[14px]">tune</span>
+<span>Деталі</span>
+</button>
+</div>
+</div>
+<!-- Section 3: Scanning Sources -->
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">travel_explore</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Які джерела сканувати?</h2>
+<span class="font-label-code text-label-code text-secondary font-semibold bg-secondary-container/10 px-space-xs py-0.5 rounded">8 активних шлюзів</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-space-xs">
+<!-- Source 1 -->
+<label class="flex items-center gap-space-sm p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="peer sr-only" type="checkbox"/>
+<div class="w-4 h-4 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary shrink-0 transition-all">
+<span class="material-symbols-outlined text-[14px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface font-medium truncate">Djinni.co</span>
+<span class="font-label-code text-label-code text-on-surface-variant">UA remote, $$$</span>
+</div>
+</label>
+<!-- Source 2 -->
+<label class="flex items-center gap-space-sm p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="peer sr-only" type="checkbox"/>
+<div class="w-4 h-4 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary shrink-0 transition-all">
+<span class="material-symbols-outlined text-[14px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface font-medium truncate">DOU.ua</span>
+<span class="font-label-code text-label-code text-on-surface-variant">UA remote</span>
+</div>
+</label>
+<!-- Source 3 -->
+<label class="flex items-center gap-space-sm p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="peer sr-only" type="checkbox"/>
+<div class="w-4 h-4 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary shrink-0 transition-all">
+<span class="material-symbols-outlined text-[14px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface font-medium truncate">Work.ua</span>
+<span class="font-label-code text-label-code text-on-surface-variant">UA portal</span>
+</div>
+</label>
+<!-- Source 4 -->
+<label class="flex items-center gap-space-sm p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors opacity-70">
+<input class="peer sr-only" type="checkbox"/>
+<div class="w-4 h-4 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary shrink-0 transition-all">
+<span class="material-symbols-outlined text-[14px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface font-medium truncate">Robota.ua</span>
+<span class="font-label-code text-label-code text-on-surface-variant">UA portal</span>
+</div>
+</label>
+<!-- Source 5 -->
+<label class="flex items-center gap-space-sm p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors opacity-70">
+<input class="peer sr-only" type="checkbox"/>
+<div class="w-4 h-4 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary shrink-0 transition-all">
+<span class="material-symbols-outlined text-[14px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface font-medium truncate">Linkedin</span>
+<span class="font-label-code text-label-code text-on-surface-variant">Worldwide, EU remote</span>
+</div>
+</label>
+<!-- Source 6 -->
+<label class="flex items-center gap-space-sm p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="peer sr-only" type="checkbox"/>
+<div class="w-4 h-4 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary shrink-0 transition-all">
+<span class="material-symbols-outlined text-[14px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface font-medium truncate">JustJoin.it</span>
+<span class="font-label-code text-label-code text-on-surface-variant">PL tech jobs</span>
+</div>
+</label>
+<!-- Source 7 -->
+<label class="flex items-center gap-space-sm p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="peer sr-only" type="checkbox"/>
+<div class="w-4 h-4 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary shrink-0 transition-all">
+<span class="material-symbols-outlined text-[14px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface font-medium truncate">Pracuj.pl</span>
+<span class="font-label-code text-label-code text-on-surface-variant">PL professional</span>
+</div>
+</label>
+<!-- Source 8 -->
+<label class="flex items-center gap-space-sm p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="peer sr-only" type="checkbox"/>
+<div class="w-4 h-4 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary shrink-0 transition-all">
+<span class="material-symbols-outlined text-[14px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface font-medium truncate">NoFluffJobs.com</span>
+<span class="font-label-code text-label-code text-on-surface-variant">PL, 100% зарплат</span>
+</div>
+</label>
+<!-- Source 9 -->
+<label class="flex items-center gap-space-sm p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors opacity-70">
+<input class="peer sr-only" type="checkbox"/>
+<div class="w-4 h-4 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary shrink-0 transition-all">
+<span class="material-symbols-outlined text-[14px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface font-medium truncate">TheProtocol.it</span>
+<span class="font-label-code text-label-code text-on-surface-variant">PL tech, новий</span>
+</div>
+</label>
+<!-- Source 10 -->
+<label class="flex items-center gap-space-sm p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="peer sr-only" type="checkbox"/>
+<div class="w-4 h-4 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary shrink-0 transition-all">
+<span class="material-symbols-outlined text-[14px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface font-medium truncate">Solid.jobs</span>
+<span class="font-label-code text-label-code text-on-surface-variant">PL IT, 100% зарплат</span>
+</div>
+</label>
+<!-- Source 11 -->
+<label class="flex items-center gap-space-sm p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="peer sr-only" type="checkbox"/>
+<div class="w-4 h-4 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary shrink-0 transition-all">
+<span class="material-symbols-outlined text-[14px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface font-medium truncate">RocketJobs.pl</span>
+<span class="font-label-code text-label-code text-on-surface-variant">PL tech jobs</span>
+</div>
+</label>
+<!-- Source 12 -->
+<label class="flex items-center gap-space-sm p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="peer sr-only" type="checkbox"/>
+<div class="w-4 h-4 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary shrink-0 transition-all">
+<span class="material-symbols-outlined text-[14px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface font-medium truncate">MinistryOfTesting</span>
+<span class="font-label-code text-label-code text-on-surface-variant">нішева QA-дошка, мало вакансій</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Section 4: Options & Filters (Execution Architecture Bento) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<!-- Bento 1: Registry Exclusion & Depth -->
+<div class="bg-surface-container-low p-space-lg rounded-xl shadow-md flex flex-col gap-space-md">
+<!-- Filter Out Applied/Dismissed -->
+<label class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-container cursor-pointer hover:bg-surface-container-high transition-colors">
+<input checked="" class="peer sr-only" type="checkbox"/>
+<div class="w-4 h-4 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary shrink-0 transition-all">
+<span class="material-symbols-outlined text-[14px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface font-semibold">Виключити вакансії з реєстру (подані / не підходять)</span>
+</label>
+<!-- Depth Radios -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-outline text-[16px]">layers</span>
+<span class="font-label-code text-label-code text-outline uppercase tracking-wider">Глибина сканування</span>
+</div>
+<div class="flex flex-col gap-space-2xs">
+<label class="flex items-center gap-space-sm p-space-xs px-space-sm rounded-lg bg-surface-container-lowest hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="peer sr-only" name="scan_depth" type="radio"/>
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-highest peer-checked:bg-primary shrink-0 transition-all shadow-inner"></div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Швидко — 1 стор/ключ. слово (~100-300 вакансій, ~10 хв)</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs px-space-sm rounded-lg bg-surface-container-lowest hover:bg-surface-container cursor-pointer transition-colors">
+<input class="peer sr-only" name="scan_depth" type="radio"/>
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-highest peer-checked:bg-primary shrink-0 transition-all shadow-inner"></div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Середньо — 2 стор/ключ. слово (~300-600 вакансій, ~20 хв)</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs px-space-sm rounded-lg bg-surface-container-lowest hover:bg-surface-container cursor-pointer transition-colors">
+<input class="peer sr-only" name="scan_depth" type="radio"/>
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-highest peer-checked:bg-primary shrink-0 transition-all shadow-inner"></div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Повністю — 4 стор/ключ. слово (~600-1200 вакансій, ~40 хв)</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs px-space-sm rounded-lg bg-surface-container-lowest hover:bg-surface-container cursor-pointer transition-colors">
+<input class="peer sr-only" name="scan_depth" type="radio"/>
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-highest peer-checked:bg-primary shrink-0 transition-all shadow-inner"></div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Всі сторінки — до останньої (максимум, ~1+ год)</span>
+</label>
+</div>
+</div>
+<!-- Scraping Engine Execution Mode -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-outline text-[16px]">memory</span>
+<span class="font-label-code text-label-code text-outline uppercase tracking-wider">Режим запуску скраперів</span>
+</div>
+<div class="flex flex-col gap-space-2xs">
+<label class="flex items-center gap-space-sm p-space-xs px-space-sm rounded-lg bg-surface-container-lowest hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="peer sr-only" name="scraper_mode" type="radio"/>
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-highest peer-checked:bg-primary shrink-0 transition-all shadow-inner"></div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Послідовно — один браузер, надійно (рекомендовано)</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs px-space-sm rounded-lg bg-surface-container-lowest hover:bg-surface-container cursor-pointer transition-colors">
+<input class="peer sr-only" name="scraper_mode" type="radio"/>
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-highest peer-checked:bg-primary shrink-0 transition-all shadow-inner"></div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Паралельно — окремі сторінки, ~2х швидше (більше RAM)</span>
+</label>
+</div>
+</div>
+</div>
+<!-- Bento 2: Results Filtering, Time Range, Browser Controls -->
+<div class="bg-surface-container-low p-space-lg rounded-xl shadow-md flex flex-col gap-space-md">
+<!-- Results Filtering -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-outline text-[16px]">filter_list</span>
+<span class="font-label-code text-label-code text-outline uppercase tracking-wider">Що показати в результатах?</span>
+</div>
+<div class="flex flex-col gap-space-2xs">
+<label class="flex items-center gap-space-sm p-space-xs px-space-sm rounded-lg bg-surface-container-lowest hover:bg-surface-container cursor-pointer transition-colors">
+<input class="peer sr-only" name="results_filter" type="radio"/>
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-highest peer-checked:bg-primary shrink-0 transition-all shadow-inner"></div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Всі вакансії — повний список без фільтру по резюме</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs px-space-sm rounded-lg bg-surface-container-lowest hover:bg-surface-container cursor-pointer transition-colors">
+<input class="peer sr-only" name="results_filter" type="radio"/>
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-highest peer-checked:bg-primary shrink-0 transition-all shadow-inner"></div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Всі вакансії + Match — повний список з колонкою відповідності</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs px-space-sm rounded-lg bg-surface-container-lowest hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="peer sr-only" name="results_filter" type="radio"/>
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-highest peer-checked:bg-primary shrink-0 transition-all shadow-inner"></div>
+<span class="font-body-sm text-body-sm text-secondary font-medium">Тільки підходящі — тільки Perfect (75+) та Good (55+)</span>
+</label>
+</div>
+</div>
+<!-- Date Range -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-outline text-[16px]">calendar_month</span>
+<span class="font-label-code text-label-code text-outline uppercase tracking-wider">Показати вакансії опубліковані за</span>
+</div>
+<div class="grid grid-cols-2 gap-space-2xs">
+<label class="flex items-center gap-space-sm p-space-xs px-space-sm rounded-lg bg-surface-container-lowest hover:bg-surface-container cursor-pointer transition-colors">
+<input class="peer sr-only" name="time_window" type="radio"/>
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-highest peer-checked:bg-primary shrink-0 transition-all shadow-inner"></div>
+<span class="font-body-sm text-body-sm text-on-surface">Всі вакансії (без обмеження)</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs px-space-sm rounded-lg bg-surface-container-lowest hover:bg-surface-container cursor-pointer transition-colors">
+<input checked="" class="peer sr-only" name="time_window" type="radio"/>
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-highest peer-checked:bg-primary shrink-0 transition-all shadow-inner"></div>
+<span class="font-body-sm text-body-sm text-secondary font-medium">Останні 7 днів</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs px-space-sm rounded-lg bg-surface-container-lowest hover:bg-surface-container cursor-pointer transition-colors">
+<input class="peer sr-only" name="time_window" type="radio"/>
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-highest peer-checked:bg-primary shrink-0 transition-all shadow-inner"></div>
+<span class="font-body-sm text-body-sm text-on-surface">Останні 14 днів</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs px-space-sm rounded-lg bg-surface-container-lowest hover:bg-surface-container cursor-pointer transition-colors">
+<input class="peer sr-only" name="time_window" type="radio"/>
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-highest peer-checked:bg-primary shrink-0 transition-all shadow-inner"></div>
+<span class="font-body-sm text-body-sm text-on-surface">Останні 30 днів</span>
+</label>
+</div>
+</div>
+<!-- Daemon Controls -->
+<div class="flex flex-col gap-space-2xs pt-space-xs">
+<label class="flex items-center gap-space-sm p-space-xs px-space-sm rounded-lg bg-surface-container cursor-pointer hover:bg-surface-container-high transition-colors">
+<input checked="" class="peer sr-only" type="checkbox"/>
+<div class="w-4 h-4 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary shrink-0 transition-all">
+<span class="material-symbols-outlined text-[14px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface">Браузер у фоновому режимі (headless)</span>
+</label>
+<label class="flex items-center gap-space-sm p-space-xs px-space-sm rounded-lg bg-surface-container cursor-pointer hover:bg-surface-container-high transition-colors">
+<input checked="" class="peer sr-only" type="checkbox"/>
+<div class="w-4 h-4 rounded bg-surface-container-highest peer-checked:bg-primary flex items-center justify-center text-on-primary shrink-0 transition-all">
+<span class="material-symbols-outlined text-[14px] scale-0 peer-checked:scale-100 transition-transform">check</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface">Відкрити результати в новій вкладці після завершення</span>
+</label>
+</div>
+</div>
+</div>
+<!-- Bottom Actions Bar (Sticky feeling) -->
+<div class="flex items-center justify-between p-space-md rounded-xl bg-surface-container-low shadow-xl">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-code text-label-code">
+<span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
+<span>Готово до запуску: 2 профілі, 8 платформ, глибина 1 ст.</span>
+</div>
+<div class="flex items-center gap-space-md">
+<button class="px-space-md py-space-xs rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-tag text-label-tag transition-colors" type="button">
+          Скасувати
+        </button>
+<button class="flex items-center gap-space-xs px-space-xl py-space-sm rounded-xl bg-primary text-on-primary font-headline-sm text-headline-sm font-semibold shadow-[0_0_16px_rgba(56,189,248,0.35)] hover:bg-primary-container hover:text-on-primary-container transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">rocket_launch</span>
+<span>Почати скан</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Dynamic tag removal micro-interaction
+  document.querySelectorAll('.cursor-pointer').forEach(el => {
+    if (el.textContent.trim() === '×') {
+      el.addEventListener('click', (e) => {
+        const tag = e.target.closest('span.inline-flex');
+        if (tag) tag.remove();
+      });
+    }
+  });
+</script></main><footer class="w-full bg-surface-container-lowest py-space-lg shadow-[0_-1px_6px_rgba(0,0,0,0.2)]"><div class="w-full px-margin flex flex-col md:flex-row items-center justify-between gap-space-sm font-label-code text-label-code text-on-surface-variant"><div>QA Jobs Monitor Telemetry Daemon • v2.6.4-prod • Worker Node #01 Active</div><div class="flex items-center gap-space-md"><span class="text-secondary flex items-center gap-space-2xs"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Scrapers Online: DOU, Djinni, Robota.ua, LinkedIn</span><span>Кеш оновлено: 17:43:04</span></div></div></footer></body></html>

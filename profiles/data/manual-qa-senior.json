@@ -1,0 +1,205 @@
+{
+  "id": "manual-qa-senior",
+  "order": 1,
+  "name": "🔍 Senior Manual QA",
+  "color": "#22c55e",
+  "description": "Senior/Lead manual QA, 5+ років, Warsaw/Remote",
+  "keywords": [
+    "qa engineer",
+    "qa lead",
+    "manual qa",
+    "quality assurance",
+    "test lead",
+    "senior qa",
+    "qa manager",
+    "qa specialist",
+    "тестувальник",
+    "тестировщик",
+    "tester oprogramowania",
+    "tester manualny",
+    "inżynier testów"
+  ],
+  "sourceOverrides": {
+    "djinni": [
+      {
+        "type": "category",
+        "primary_keyword": "QA+Engineer"
+      },
+      {
+        "type": "category",
+        "primary_keyword": "QA+Lead"
+      },
+      {
+        "type": "category",
+        "primary_keyword": "Quality+Assurance"
+      },
+      {
+        "type": "text",
+        "keywords": "Manual+QA+-developer+-junior"
+      },
+      {
+        "type": "text",
+        "keywords": "тестувальник+-junior"
+      }
+    ],
+    "dou": [
+      "https://jobs.dou.ua/vacancies/?category=QA&exp=5plus&remote",
+      "https://jobs.dou.ua/vacancies/?category=QA&exp=3-5&remote",
+      "https://jobs.dou.ua/vacancies/?search=QA+Lead&remote",
+      "https://jobs.dou.ua/vacancies/?search=Manual+QA&remote"
+    ],
+    "nofluffjobs": [
+      "category%3Dtesting",
+      "category%3Dqa",
+      "requirement%3Dmanual+testing",
+      "keyword%3Dqa+engineer"
+    ],
+    "linkedin": [
+      {
+        "keywords": "manual qa engineer",
+        "remote": true
+      },
+      {
+        "keywords": "qa engineer manual testing",
+        "remote": true
+      },
+      {
+        "keywords": "senior qa engineer",
+        "remote": true
+      },
+      {
+        "keywords": "qa lead manual",
+        "remote": true
+      }
+    ]
+  },
+  "titleMustMatch": [
+    "qa",
+    "qc",
+    "quality",
+    "tester",
+    "testing",
+    "тестувальник",
+    "тестировщик",
+    "tester oprogramowania",
+    "inżynier testów",
+    "kontrola jakości",
+    "zapewnienie jakości",
+    "quality control"
+  ],
+  "salaryExpectation": {
+    "minUsd": 2500,
+    "goodUsd": 4000,
+    "dreamUsd": 5500
+  },
+  "titlePreferred": [
+    "senior qa",
+    "qa lead",
+    "lead qa",
+    "manual qa",
+    "qa engineer",
+    "test lead",
+    "qa manager",
+    "principal qa"
+  ],
+  "preferred": [
+    "fintech",
+    "banking",
+    "insurance",
+    "risk management",
+    "financial",
+    "logistics",
+    "payments",
+    "trading",
+    "remote",
+    "b2b",
+    "fully remote",
+    "senior",
+    "lead",
+    "english",
+    "international",
+    "agile",
+    "scrum"
+  ],
+  "skillsHave": [
+    "manual",
+    "functional",
+    "regression",
+    "smoke",
+    "exploratory",
+    "integration",
+    "accessibility",
+    "uat",
+    "risk-based",
+    "black-box",
+    "test strategy",
+    "test plan",
+    "test case",
+    "jira",
+    "confluence",
+    "testrail",
+    "testlink",
+    "zephyr",
+    "xray",
+    "git",
+    "sql",
+    "postman",
+    "swagger",
+    "rest api",
+    "api testing",
+    "kanban",
+    "sdlc",
+    "stlc",
+    "mentor"
+  ],
+  "skillsMissing": [
+    "python developer",
+    "javascript developer",
+    "java developer",
+    "react developer",
+    "angular developer",
+    "backend developer",
+    "docker",
+    "kubernetes",
+    "terraform",
+    "embedded",
+    "fpga"
+  ],
+  "wrongRoles": [
+    "automation engineer",
+    "sdet",
+    "developer in test",
+    "devops engineer",
+    "backend developer",
+    "frontend developer",
+    "data engineer",
+    "data scientist",
+    "ml engineer",
+    "junior qa",
+    "stażysta",
+    "trainee",
+    "intern"
+  ],
+  "automationThreshold": 3,
+  "automationTools": [
+    "selenium",
+    "cypress",
+    "playwright",
+    "webdriverio",
+    "appium",
+    "robot framework",
+    "katalon",
+    "testcomplete",
+    "ranorex",
+    "pytest",
+    "junit",
+    "testng",
+    "k6",
+    "jmeter",
+    "gatling"
+  ],
+  "defaultMinusFilters": [
+    "junior",
+    "embedded"
+  ]
+}

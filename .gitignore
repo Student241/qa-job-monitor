@@ -1,0 +1,10 @@
+node_modules/
+# особисті дані та секрети
+login/
+output/
+registry.json
+.claude/
+*.bak
+*.bak-*
+*.log
+.env

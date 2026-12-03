@@ -1,0 +1,24 @@
+{
+  "name": "qa-job-monitor",
+  "version": "1.0.0",
+  "description": "QA job monitor — Petro Antonov",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "server": "node server.js",
+    "web": "node web/app.js",
+    "smoke-test": "node scripts/smoke-test.js",
+    "install-browsers": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "chalk": "4.1.2",
+    "exceljs": "^4.4.0",
+    "inquirer": "8.2.6",
+    "nodemailer": "^10.0.10",
+    "ora": "5.4.1",
+    "playwright": "^1.44.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}

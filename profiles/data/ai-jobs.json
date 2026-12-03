@@ -1,0 +1,73 @@
+{
+  "id": "ai-jobs",
+  "order": 5,
+  "name": "🧠 AI / LLM Jobs",
+  "color": "#ec4899",
+  "description": "Prompt Engineer, AI QA, LLM Engineer, AI Product",
+  "keywords": [
+    "prompt engineer", "prompt engineering",
+    "llm engineer", "ai engineer", "ai quality",
+    "ml engineer", "machine learning engineer",
+    "ai product manager", "ai consultant",
+    "generative ai", "genai", "rag engineer",
+    "ai qa", "ai testing", "llm testing",
+    "nlp engineer", "computer vision engineer",
+    "ai quality assurance", "model evaluation"
+  ],
+  "sourceOverrides": {
+    "djinni": [
+      { "type": "text", "keywords": "AI+Engineer" },
+      { "type": "text", "keywords": "LLM+Engineer" },
+      { "type": "text", "keywords": "Prompt+Engineer" },
+      { "type": "text", "keywords": "Machine+Learning+Engineer" },
+      { "type": "text", "keywords": "AI+QA" }
+    ],
+    "dou": [
+      "https://jobs.dou.ua/vacancies/?search=AI+Engineer&remote",
+      "https://jobs.dou.ua/vacancies/?search=LLM&remote",
+      "https://jobs.dou.ua/vacancies/?search=prompt+engineer&remote",
+      "https://jobs.dou.ua/vacancies/?search=machine+learning&remote",
+      "https://jobs.dou.ua/vacancies/?category=Machine+Learning"
+    ],
+    "nofluffjobs": [
+      "keyword%3Dllm",
+      "keyword%3Dprompt+engineer",
+      "keyword%3Dai+engineer",
+      "category%3Dmachine-learning"
+    ]
+  },
+  "titleMustMatch": [
+    "ai", "llm", "ml", "machine learning", "prompt",
+    "artificial intelligence", "generative",
+    "nlp", "computer vision", "data scientist",
+    "ai quality", "ai qa", "rag"
+  ],
+  "salaryExpectation": { "minUsd": 3000, "goodUsd": 5000, "dreamUsd": 8000 },
+  "titlePreferred": [
+    "senior ai", "ai engineer", "llm engineer", "prompt engineer",
+    "ai quality", "ml engineer", "ai product"
+  ],
+  "preferred": [
+    "openai", "gpt", "claude", "llama", "gemini", "anthropic",
+    "langchain", "rag", "vector database",
+    "remote", "b2b", "english", "international",
+    "saas", "product", "fintech"
+  ],
+  "skillsHave": [
+    "python", "openai", "langchain", "hugging face",
+    "prompt engineering", "rag", "embeddings", "vector",
+    "rest api", "sql", "git",
+    "agile", "scrum", "english"
+  ],
+  "skillsMissing": [
+    "embedded", "fpga", "hardware", "firmware"
+  ],
+  "wrongRoles": [
+    "devops engineer", "backend developer", "frontend developer",
+    "embedded", "fpga", "hardware",
+    "junior", "stażysta", "intern"
+  ],
+  "automationThreshold": 99,
+  "automationTools": [],
+  "defaultMinusFilters": ["embedded"]
+}

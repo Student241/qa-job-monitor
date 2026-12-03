@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="uk"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-bright": "#31394d", "on-tertiary-container": "#613b00", "inverse-surface": "#dae2fd", "on-secondary-fixed": "#002113", "on-primary-fixed": "#001e2c", "tertiary-fixed-dim": "#ffb95f", "surface-container": "#171f33", "on-surface": "#dae2fd", "surface-container-high": "#222a3d", "surface": "#0b1326", "on-surface-variant": "#bdc8d1", "on-primary-fixed-variant": "#004c69", "surface-container-highest": "#2d3449", "on-secondary-container": "#00311f", "outline-variant": "#3e484f", "on-primary": "#00354a", "primary": "#8ed5ff", "tertiary-fixed": "#ffddb8", "surface-tint": "#7bd0ff", "secondary-container": "#00a572", "on-tertiary": "#472a00", "on-secondary": "#003824", "error-container": "#93000a", "surface-dim": "#0b1326", "tertiary-container": "#f59e0b", "on-tertiary-fixed-variant": "#653e00", "surface-container-low": "#131b2e", "on-secondary-fixed-variant": "#005236", "on-error": "#690005", "tertiary": "#ffc174", "surface-variant": "#2d3449", "inverse-on-surface": "#283044", "secondary": "#4edea3", "primary-fixed": "#c4e7ff", "surface-container-lowest": "#060e20", "secondary-fixed-dim": "#4edea3", "primary-container": "#38bdf8", "inverse-primary": "#00668a", "error": "#ffb4ab", "on-background": "#dae2fd", "primary-fixed-dim": "#7bd0ff", "on-tertiary-fixed": "#2a1700", "background": "#0b1326", "outline": "#87929a", "secondary-fixed": "#6ffbbe", "on-primary-container": "#004965", "on-error-container": "#ffdad6" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-xs": "0.25rem", "margin": "1.25rem", "gutter": "0.75rem", "space-lg": "1.25rem", "space-2xs": "0.125rem", "space-2xl": "2.5rem", "space-md": "0.75rem", "space-xl": "1.75rem", "space-sm": "0.5rem" }, "fontFamily": { "display-lg": [ "Geist" ], "stat-metric": [ "JetBrains Mono" ], "headline-sm": [ "Geist" ], "label-code": [ "JetBrains Mono" ], "body-sm": [ "Geist" ], "headline-md": [ "Geist" ], "label-tag": [ "Geist" ], "body-md": [ "Geist" ] }, "fontSize": { "display-lg": [ "30px", { "lineHeight": "38px", "letterSpacing": "-0.03em", "fontWeight": "600" } ], "stat-metric": [ "22px", { "lineHeight": "26px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "headline-sm": [ "16px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "label-code": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" } ], "body-sm": [ "12px", { "lineHeight": "16px", "fontWeight": "400" } ], "headline-md": [ "20px", { "lineHeight": "28px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "label-tag": [ "11px", { "lineHeight": "14px", "fontWeight": "500" } ], "body-md": [ "13px", { "lineHeight": "18px", "fontWeight": "400" } ] } } } };</script></head><body class="bg-background font-body-md text-on-surface antialiased min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.25)]"><div class="h-20 w-full px-margin flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-sm"><div class="w-2.5 h-2.5 rounded-full bg-secondary shadow-[0_0_8px_rgba(78,222,163,0.6)] animate-pulse"></div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[20px]">radar</span><span class="font-headline-sm text-headline-sm tracking-tight text-on-surface">QA Jobs Monitor</span></div><div class="flex items-center gap-space-xs font-label-code text-label-code text-on-surface-variant"><span class="text-primary">Petro Antonov</span><span>•</span><span>07.10.2026, 17:43:04</span><span>•</span><span class="text-on-surface font-semibold">1247 вакансій</span><span class="text-outline">(вилучено дублів: 1087)</span></div></div></div><nav class="hidden xl:flex items-center gap-space-xs ml-space-md p-space-2xs bg-surface-container-low rounded-xl" data-active-classes="bg-surface-container-high text-primary font-semibold"><a class="px-space-md py-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-body-sm text-body-sm" data-path="vacancies-table" href="#">Вакансії (Таблиця)</a><a class="px-space-md py-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-body-sm text-body-sm" data-path="scanner-settings-profiles" href="#">Налаштування сканнера (Профілі)</a><a class="px-space-md py-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-body-sm text-body-sm" data-path="viewed-archive" href="#">Переглянуті</a><a class="px-space-md py-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-body-sm text-body-sm" data-path="applied-pipeline" href="#">Подані</a><a class="px-space-md py-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-body-sm text-body-sm" data-path="saved-later" href="#">Пізніше</a></nav></div><div class="flex items-center gap-space-sm"><div class="hidden md:flex items-center gap-space-xs"><div class="flex items-center gap-space-xs px-space-sm py-space-2xs rounded-lg bg-surface-container-low text-on-surface-variant font-label-code text-label-code"><span class="material-symbols-outlined text-[14px]">visibility</span><span>Переглянуті: 428</span></div><div class="flex items-center gap-space-xs px-space-sm py-space-2xs rounded-lg bg-secondary-container/20 text-secondary font-label-code text-label-code"><span class="material-symbols-outlined text-[14px]">check_circle</span><span>Подані (0)</span></div><div class="flex items-center gap-space-xs px-space-sm py-space-2xs rounded-lg bg-tertiary-container/20 text-tertiary font-label-code text-label-code"><span class="material-symbols-outlined text-[14px]">star</span><span>Пізніше (14)</span></div></div><button class="flex items-center gap-space-xs px-space-md py-space-xs bg-primary text-on-primary rounded-xl font-label-tag text-label-tag font-semibold shadow-[0_0_12px_rgba(56,189,248,0.25)] hover:bg-primary-container hover:text-on-primary-container transition-all"><span class="material-symbols-outlined text-[16px]">sync</span><span>Синхронізувати все</span></button><div class="flex items-center gap-space-xs pl-space-xs"><button class="w-8 h-8 rounded-xl bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[18px]">tune</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-20 bg-background"><div class="flex flex-col w-full">
+<div class="w-full max-w-[1280px] mx-auto px-margin py-space-xl flex flex-col gap-space-lg">
+<!-- Top Telemetry & Controls Meta Breadcrumb -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm font-label-code text-label-code text-on-surface-variant">
+<span class="flex items-center gap-space-2xs text-primary font-semibold">
+<span class="material-symbols-outlined text-[15px]">terminal</span>
+          RUN-ID #20261007-1743
+        </span>
+<span class="text-outline-variant">/</span>
+<span class="text-on-surface">Telemetry &amp; Scrape Execution</span>
+<span class="text-outline-variant">/</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-high text-secondary text-label-code font-semibold flex items-center gap-space-2xs">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Live Sync Complete
+        </span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="flex items-center gap-space-2xs px-space-sm py-space-2xs rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-label-code text-label-code" id="toggleRawLogsBtn">
+<span class="material-symbols-outlined text-[14px]">view_timeline</span>
+<span>Переключити вигляд логів</span>
+</button>
+<button class="flex items-center gap-space-2xs px-space-sm py-space-2xs rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-label-code text-label-code">
+<span class="material-symbols-outlined text-[14px]">file_download</span>
+<span>JSON Експорт</span>
+</button>
+</div>
+</div>
+<!-- Main Execution Master Card -->
+<div class="w-full bg-surface-container-low rounded-xl shadow-xl p-space-lg flex flex-col gap-space-md">
+<!-- Scan Header & Status Bar -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-2xs">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-tertiary-container/20 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[20px]">bolt</span>
+</div>
+<h1 class="font-headline-md text-headline-md text-on-surface tracking-tight">Прогрес скану</h1>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded-full bg-secondary-container/20 text-secondary font-label-tag text-label-tag font-semibold">
+<span class="material-symbols-outlined text-[13px]">check_circle</span>
+              завершено
+            </span>
+</div>
+<div class="flex flex-wrap items-center gap-x-space-md gap-y-space-2xs font-body-sm text-body-sm text-on-surface-variant mt-space-2xs">
+<span class="flex items-center gap-space-2xs">
+<span class="text-outline">Курси валют:</span>
+<span class="font-label-code text-label-code text-on-surface font-semibold">PLN/USD 3.78</span>
+<span class="text-outline-variant">·</span>
+<span class="font-label-code text-label-code text-on-surface font-semibold">EUR/USD 0.93</span>
+</span>
+<span class="text-outline-variant hidden sm:inline">|</span>
+<span class="flex items-center gap-space-2xs">
+<span class="text-primary font-semibold">10 джерел</span>
+<span class="text-outline-variant">·</span>
+<span>глибина всі сторінки</span>
+<span class="text-outline-variant">·</span>
+<span class="text-tertiary font-semibold flex items-center gap-space-2xs">
+<span class="material-symbols-outlined text-[14px]">bolt</span>паралельно
+              </span>
+</span>
+</div>
+</div>
+<!-- Telemetry Pill Indicators -->
+<div class="flex items-center gap-space-sm">
+<div class="flex flex-col items-end px-space-md py-space-xs rounded-lg bg-surface-container-high/60">
+<span class="font-label-code text-label-code text-on-surface-variant">Середній час відповіді</span>
+<span class="font-stat-metric text-[16px] text-primary">1.82s</span>
+</div>
+<div class="flex flex-col items-end px-space-md py-space-xs rounded-lg bg-surface-container-high/60">
+<span class="font-label-code text-label-code text-on-surface-variant">Пропускна здатність</span>
+<span class="font-stat-metric text-[16px] text-secondary">24.2 req/s</span>
+</div>
+</div>
+</div>
+<!-- Overall Progress Bar Matrix -->
+<div class="w-full flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-center justify-between font-label-code text-label-code">
+<div class="flex items-center gap-space-xs">
+<span class="text-on-surface font-semibold">10/10</span>
+<span class="text-on-surface-variant">джерел завершено</span>
+<span class="text-secondary font-semibold ml-space-xs">(100%)</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-stat-metric text-[15px] text-secondary">2335</span>
+<span class="text-on-surface-variant">вакансій знайдено</span>
+</div>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-lowest overflow-hidden p-space-2xs flex">
+<div class="h-full rounded-full bg-gradient-to-r from-primary via-primary-container to-secondary w-full transition-all duration-1000 shadow-[0_0_12px_rgba(78,222,163,0.5)]"></div>
+</div>
+</div>
+<!-- Sources Breakdown List (10 Scrapers) -->
+<div class="flex flex-col gap-space-xs pt-space-sm">
+<!-- 1. Djinni -->
+<div class="w-full rounded-xl bg-surface-container/70 hover:bg-surface-container p-space-md transition-all shadow-sm flex flex-col gap-space-xs group">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_6px_rgba(78,222,163,0.8)]"></span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight">djinni</span>
+<span class="font-label-code text-label-code text-on-surface-variant bg-surface-container-lowest px-space-xs py-space-2xs rounded">2хв 14с</span>
+<span class="text-outline-variant text-[11px] font-label-code hidden sm:inline">HTTP 200 • 8 сторінок</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-stat-metric text-[15px] text-secondary font-bold">186</span>
+<span class="font-label-code text-label-code text-on-surface-variant">вакансій</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs pt-space-2xs">
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">Djinni стор 9</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">Djinni стор 10</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">Djinni стор 11</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">Djinni стор 12</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">Djinni стор 13</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">Djinni стор 14</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">Djinni стор 15</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">Djinni стор 1</span>
+</div>
+</div>
+<!-- 2. DOU -->
+<div class="w-full rounded-xl bg-surface-container/70 hover:bg-surface-container p-space-md transition-all shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_6px_rgba(78,222,163,0.8)]"></span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight">dou</span>
+<span class="font-label-code text-label-code text-on-surface-variant bg-surface-container-lowest px-space-xs py-space-2xs rounded">23.6s</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-outline font-label-code text-label-code hidden sm:inline">jobs.dou.ua/vacancies/?category=QA</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-stat-metric text-[15px] text-secondary font-bold">60</span>
+<span class="font-label-code text-label-code text-on-surface-variant">вакансій</span>
+</div>
+</div>
+<!-- 3. Work.ua -->
+<div class="w-full rounded-xl bg-surface-container/70 hover:bg-surface-container p-space-md transition-all shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_6px_rgba(78,222,163,0.8)]"></span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight">workua</span>
+<span class="font-label-code text-label-code text-on-surface-variant bg-surface-container-lowest px-space-xs py-space-2xs rounded">43.0s</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-outline font-label-code text-label-code hidden sm:inline">paginated DOM feed</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-stat-metric text-[15px] text-secondary font-bold">121</span>
+<span class="font-label-code text-label-code text-on-surface-variant">вакансій</span>
+</div>
+</div>
+<!-- 4. Robota.ua -->
+<div class="w-full rounded-xl bg-surface-container/70 hover:bg-surface-container p-space-md transition-all shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_6px_rgba(78,222,163,0.8)]"></span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight">robotaua</span>
+<span class="font-label-code text-label-code text-on-surface-variant bg-surface-container-lowest px-space-xs py-space-2xs rounded">2хв 30с</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-outline font-label-code text-label-code hidden sm:inline">GraphQL Client payload</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-stat-metric text-[15px] text-secondary font-bold">56</span>
+<span class="font-label-code text-label-code text-on-surface-variant">вакансій</span>
+</div>
+</div>
+<!-- 5. Just Join IT -->
+<div class="w-full rounded-xl bg-surface-container/70 hover:bg-surface-container p-space-md transition-all shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_6px_rgba(78,222,163,0.8)]"></span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight">justjoin</span>
+<span class="font-label-code text-label-code text-on-surface-variant bg-surface-container-lowest px-space-xs py-space-2xs rounded">1.4s</span>
+<span class="text-outline-variant text-[11px] font-label-code hidden sm:inline">Direct REST API • Fast sync</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-stat-metric text-[15px] text-secondary font-bold">506</span>
+<span class="font-label-code text-label-code text-on-surface-variant">вакансій</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs pt-space-2xs">
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">API стор 1</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">API стор 2</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">API стор 3</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">API стор 4</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">API стор 5</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">API стор 6</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">API стор 7</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">API стор 8</span>
+</div>
+</div>
+<!-- 6. Pracuj.pl -->
+<div class="w-full rounded-xl bg-surface-container/70 hover:bg-surface-container p-space-md transition-all shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_6px_rgba(78,222,163,0.8)]"></span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight">pracuj</span>
+<span class="font-label-code text-label-code text-on-surface-variant bg-surface-container-lowest px-space-xs py-space-2xs rounded">5хв 27с</span>
+<span class="text-outline-variant text-[11px] font-label-code hidden sm:inline">Anti-bot rotating sessions</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-stat-metric text-[15px] text-secondary font-bold">205</span>
+<span class="font-label-code text-label-code text-on-surface-variant">вакансій</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs pt-space-2xs">
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">tester · стор 3</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">tester · стор 4</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">tester · стор 5</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">tester · стор 6</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">tester · стор 7</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">test engineer · стор 1</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">test engineer · стор 2</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">test engineer · стор 3</span>
+</div>
+</div>
+<!-- 7. No Fluff Jobs -->
+<div class="w-full rounded-xl bg-surface-container/70 hover:bg-surface-container p-space-md transition-all shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_6px_rgba(78,222,163,0.8)]"></span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight">nofluffjobs</span>
+<span class="font-label-code text-label-code text-on-surface-variant bg-surface-container-lowest px-space-xs py-space-2xs rounded">5.1s</span>
+<span class="text-outline-variant text-[11px] font-label-code hidden sm:inline">Bulk JSON Archive stream</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-stat-metric text-[15px] text-secondary font-bold">1015</span>
+<span class="font-label-code text-label-code text-on-surface-variant">вакансій</span>
+</div>
+</div>
+<div class="flex items-center pt-space-2xs">
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-primary font-label-code text-label-code">API: /api/posting (весь каталог, gzip)...</span>
+</div>
+</div>
+<!-- 8. Solid Jobs -->
+<div class="w-full rounded-xl bg-surface-container/70 hover:bg-surface-container p-space-md transition-all shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_6px_rgba(78,222,163,0.8)]"></span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight">solidjobs</span>
+<span class="font-label-code text-label-code text-on-surface-variant bg-surface-container-lowest px-space-xs py-space-2xs rounded">0.4s</span>
+<span class="text-outline-variant text-[11px] font-label-code hidden sm:inline">RSS Synced</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-stat-metric text-[15px] text-secondary font-bold">163</span>
+<span class="font-label-code text-label-code text-on-surface-variant">вакансій</span>
+</div>
+</div>
+<div class="flex items-center pt-space-2xs">
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">RSS feed...</span>
+</div>
+</div>
+<!-- 9. RocketJobs -->
+<div class="w-full rounded-xl bg-surface-container/70 hover:bg-surface-container p-space-md transition-all shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_6px_rgba(78,222,163,0.8)]"></span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight">rocketjobs</span>
+<span class="font-label-code text-label-code text-on-surface-variant bg-surface-container-lowest px-space-xs py-space-2xs rounded">5.3s</span>
+<span class="text-outline-variant text-[11px] font-label-code hidden sm:inline">Multi-keyword expansion query</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-stat-metric text-[15px] text-secondary font-bold">22</span>
+<span class="font-label-code text-label-code text-on-surface-variant">вакансій</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-xs pt-space-2xs">
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">qa specialist</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">тестувальник</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">тестировщик</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">tester oprogramowania</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">tester manualny</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">inżynier testów</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">tester</span>
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">test engineer</span>
+</div>
+</div>
+<!-- 10. Ministry of Testing -->
+<div class="w-full rounded-xl bg-surface-container/70 hover:bg-surface-container p-space-md transition-all shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_6px_rgba(78,222,163,0.8)]"></span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight">ministryoftesting</span>
+<span class="font-label-code text-label-code text-on-surface-variant bg-surface-container-lowest px-space-xs py-space-2xs rounded">3.3s</span>
+<span class="text-outline-variant text-[11px] font-label-code hidden sm:inline">Niche community board</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-stat-metric text-[15px] text-secondary font-bold">1</span>
+<span class="font-label-code text-label-code text-on-surface-variant">вакансій</span>
+</div>
+</div>
+<div class="flex items-center pt-space-2xs">
+<span class="px-space-xs py-space-2xs rounded bg-surface-container-lowest text-on-surface-variant font-label-code text-label-code">ministryoftesting.com/jobs...</span>
+</div>
+</div>
+</div>
+<!-- Terminal / Detailed Log Card -->
+<div class="w-full flex flex-col gap-space-xs pt-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="font-label-code text-label-code uppercase tracking-wider text-on-surface font-semibold">Детальний журнал</span>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface-variant font-label-code text-label-code">
+<span class="flex items-center gap-space-2xs text-secondary"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Socket Open</span>
+<span>UTF-8</span>
+</div>
+</div>
+<!-- Terminal Console View -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-md shadow-inner flex flex-col">
+<div class="h-44 overflow-y-auto space-y-1 font-label-code text-label-code text-on-surface-variant selection:bg-primary-container selection:text-on-primary-container pr-space-xs">
+<div class="text-primary font-semibold flex items-center gap-space-xs">
+<span class="text-primary-container">▸</span>
+<span>Етап: rates</span>
+<span class="text-outline text-[10px] ml-auto">17:42:01.102</span>
+</div>
+<div class="pl-space-md text-outline">Fetching currency exchange table from NBP API... PLN/USD 3.784, EUR/USD 0.931</div>
+<div class="text-primary font-semibold flex items-center gap-space-xs pt-space-2xs">
+<span class="text-primary-container">▸</span>
+<span>Етап: scraping</span>
+<span class="text-outline text-[10px] ml-auto">17:42:02.441</span>
+</div>
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="font-bold">✓</span>
+<span class="text-on-surface">solidjobs:</span>
+<span class="text-secondary font-semibold">163 вакансій</span>
+<span class="text-outline">(0.4s)</span>
+</div>
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="font-bold">✓</span>
+<span class="text-on-surface">justjoin:</span>
+<span class="text-secondary font-semibold">506 вакансій</span>
+<span class="text-outline">(1.4s)</span>
+</div>
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="font-bold">✓</span>
+<span class="text-on-surface">ministryoftesting:</span>
+<span class="text-secondary font-semibold">1 вакансій</span>
+<span class="text-outline">(3.3s)</span>
+</div>
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="font-bold">✓</span>
+<span class="text-on-surface">nofluffjobs:</span>
+<span class="text-secondary font-semibold">1015 вакансій</span>
+<span class="text-outline">(5.1s)</span>
+</div>
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="font-bold">✓</span>
+<span class="text-on-surface">rocketjobs:</span>
+<span class="text-secondary font-semibold">22 вакансій</span>
+<span class="text-outline">(5.3s)</span>
+</div>
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="font-bold">✓</span>
+<span class="text-on-surface">dou:</span>
+<span class="text-secondary font-semibold">60 вакансій</span>
+<span class="text-outline">(23.6s)</span>
+</div>
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="font-bold">✓</span>
+<span class="text-on-surface">workua:</span>
+<span class="text-secondary font-semibold">121 вакансій</span>
+<span class="text-outline">(43.0s)</span>
+</div>
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="font-bold">✓</span>
+<span class="text-on-surface">djinni:</span>
+<span class="text-secondary font-semibold">186 вакансій</span>
+<span class="text-outline">(2хв 14с)</span>
+</div>
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="font-bold">✓</span>
+<span class="text-on-surface">robotaua:</span>
+<span class="text-secondary font-semibold">56 вакансій</span>
+<span class="text-outline">(2хв 30с)</span>
+</div>
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="font-bold">✓</span>
+<span class="text-on-surface">pracuj:</span>
+<span class="text-secondary font-semibold">205 вакансій</span>
+<span class="text-outline">(5хв 27с)</span>
+</div>
+<div class="text-primary font-semibold flex items-center gap-space-xs pt-space-2xs">
+<span class="text-primary-container">▸</span>
+<span>Етап: deduplication &amp; registry cross-check</span>
+<span class="text-outline text-[10px] ml-auto">17:47:29.890</span>
+</div>
+<div class="pl-space-md text-outline">Нормалізація заголовків посад, очищення HTML тегів та хешування опису вакансії...</div>
+<div class="pl-space-md text-secondary">Завершено. Виявлено 136 точних URL дублів та 951 дублів за контекстним змістом (TF-IDF/cosine metric 0.94).</div>
+</div>
+</div>
+</div>
+<!-- Summary Stats Bottom Counters -->
+<div class="pt-space-sm flex flex-col gap-space-md">
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-space-sm">
+<!-- Stat 1 -->
+<div class="flex flex-col gap-space-2xs p-space-md rounded-xl bg-surface-container shadow-sm">
+<span class="font-stat-metric text-stat-metric text-on-surface tracking-tight">2335</span>
+<span class="font-label-code text-label-code text-on-surface-variant">знайдено сирих</span>
+</div>
+<!-- Stat 2 -->
+<div class="flex flex-col gap-space-2xs p-space-md rounded-xl bg-surface-container shadow-sm">
+<span class="font-stat-metric text-stat-metric text-primary tracking-tight">1247</span>
+<span class="font-label-code text-label-code text-on-surface-variant font-medium">вакансій у звіті</span>
+</div>
+<!-- Stat 3 -->
+<div class="flex flex-col gap-space-2xs p-space-md rounded-xl bg-surface-container shadow-sm">
+<span class="font-stat-metric text-stat-metric text-tertiary tracking-tight">136</span>
+<span class="font-label-code text-label-code text-on-surface-variant">дублі URL</span>
+</div>
+<!-- Stat 4 -->
+<div class="flex flex-col gap-space-2xs p-space-md rounded-xl bg-surface-container shadow-sm">
+<span class="font-stat-metric text-stat-metric text-error tracking-tight">951</span>
+<span class="font-label-code text-label-code text-on-surface-variant">дублі за змістом</span>
+</div>
+<!-- Stat 5 -->
+<div class="col-span-2 sm:col-span-1 flex flex-col gap-space-2xs p-space-md rounded-xl bg-surface-container shadow-sm">
+<span class="font-stat-metric text-stat-metric text-secondary tracking-tight">1</span>
+<span class="font-label-code text-label-code text-on-surface-variant">з реєстру</span>
+</div>
+</div>
+<!-- Interactive Duplicate Inspector Accordion -->
+<div class="flex flex-col gap-space-xs">
+<button class="flex items-center gap-space-xs font-label-code text-label-code text-on-surface-variant hover:text-primary transition-colors text-left group" id="duplicatesToggle">
+<span class="transition-transform duration-200 text-primary" id="duplicatesChevron">►</span>
+<span>Показати приклади дублів за змістом (15)</span>
+</button>
+<div class="hidden flex-col gap-space-xs p-space-md rounded-xl bg-surface-container-lowest transition-all" id="duplicatesContent">
+<div class="text-on-surface font-label-code text-label-code mb-space-xs font-semibold text-primary">Знайдені крос-платформні дублікати:</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-xs font-label-code text-label-code">
+<div class="p-space-xs rounded bg-surface-container flex flex-col gap-space-2xs">
+<div class="flex items-center justify-between text-on-surface">
+<span class="font-semibold text-primary">Senior QA Automation Engineer</span>
+<span class="text-secondary text-[10px]">99% match</span>
+</div>
+<div class="text-outline text-body-sm">Grammarly • Djinni (ID: 418290) = JustJoinIT (ID: 10294)</div>
+</div>
+<div class="p-space-xs rounded bg-surface-container flex flex-col gap-space-2xs">
+<div class="flex items-center justify-between text-on-surface">
+<span class="font-semibold text-primary">Lead Quality Engineer (Python/PyTest)</span>
+<span class="text-secondary text-[10px]">98% match</span>
+</div>
+<div class="text-outline text-body-sm">SoftServe • NoFluffJobs = Pracuj.pl</div>
+</div>
+<div class="p-space-xs rounded bg-surface-container flex flex-col gap-space-2xs">
+<div class="flex items-center justify-between text-on-surface">
+<span class="font-semibold text-primary">QA Manual / API Tester</span>
+<span class="text-secondary text-[10px]">96% match</span>
+</div>
+<div class="text-outline text-body-sm">Genesis • Robota.ua = DOU.ua</div>
+</div>
+<div class="p-space-xs rounded bg-surface-container flex flex-col gap-space-2xs">
+<div class="flex items-center justify-between text-on-surface">
+<span class="font-semibold text-primary">SDET / Automation Engineer (Cypress)</span>
+<span class="text-secondary text-[10px]">95% match</span>
+</div>
+<div class="text-outline text-body-sm">Ciklum • JustJoinIT = SolidJobs</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Action Row -->
+<div class="flex flex-col-reverse sm:flex-row items-center justify-end gap-space-sm pt-space-md">
+<a class="w-full sm:w-auto px-space-md py-space-xs rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-tag text-label-tag font-semibold transition-all flex items-center justify-center gap-space-xs text-center" href="#">
+<span class="material-symbols-outlined text-[16px]">arrow_back</span>
+<span>До списку ранів</span>
+</a>
+<a class="w-full sm:w-auto px-space-xl py-space-xs rounded-xl bg-primary text-on-primary font-label-tag text-label-tag font-semibold hover:bg-primary-container hover:text-on-primary-container shadow-[0_0_16px_rgba(56,189,248,0.3)] transition-all flex items-center justify-center gap-space-xs text-center" href="#">
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+<span>Відкрити результати</span>
+</a>
+</div>
+</div>
+<!-- Telemetry Diagnostic Stream Footer Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm">
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-sm flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">memory</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-code text-label-code text-on-surface-variant">Worker Memory Heap</span>
+<span class="font-stat-metric text-[16px] text-on-surface">148.4 MB <span class="text-secondary font-label-code text-[11px] font-normal">(-12% opt)</span></span>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-sm flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">speed</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-code text-label-code text-on-surface-variant">Загальний час виконання</span>
+<span class="font-stat-metric text-[16px] text-on-surface">5хв 31с <span class="text-outline font-label-code text-[11px] font-normal">(Bottleneck: Pracuj)</span></span>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-sm flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[20px]">filter_alt</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-code text-label-code text-on-surface-variant">Ефективність дедуплікації</span>
+<span class="font-stat-metric text-[16px] text-on-surface">46.6% <span class="text-primary font-label-code text-[11px] font-normal">(Чистий сигнал)</span></span>
+</div>
+</div>
+</div>
+</div>
+<script>
+    (function() {
+      const toggleBtn = document.getElementById('duplicatesToggle');
+      const content = document.getElementById('duplicatesContent');
+      const chevron = document.getElementById('duplicatesChevron');
+      
+      if (toggleBtn && content && chevron) {
+        toggleBtn.addEventListener('click', function() {
+          const isHidden = content.classList.contains('hidden');
+          if (isHidden) {
+            content.classList.remove('hidden');
+            content.classList.add('flex');
+            chevron.textContent = '▼';
+          } else {
+            content.classList.add('hidden');
+            content.classList.remove('flex');
+            chevron.textContent = '►';
+          }
+        });
+      }
+
+      const toggleRawBtn = document.getElementById('toggleRawLogsBtn');
+      if (toggleRawBtn) {
+        toggleRawBtn.addEventListener('click', function() {
+          const terminal = document.querySelector('.h-44');
+          if (terminal) {
+            if (terminal.classList.contains('h-44')) {
+              terminal.classList.remove('h-44');
+              terminal.classList.add('h-80');
+              toggleRawBtn.classList.add('text-primary');
+            } else {
+              terminal.classList.remove('h-80');
+              terminal.classList.add('h-44');
+              toggleRawBtn.classList.remove('text-primary');
+            }
+          }
+        });
+      }
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest py-space-lg shadow-[0_-1px_6px_rgba(0,0,0,0.2)]"><div class="w-full px-margin flex flex-col md:flex-row items-center justify-between gap-space-sm font-label-code text-label-code text-on-surface-variant"><div>QA Jobs Monitor Telemetry Daemon • v2.6.4-prod • Worker Node #01 Active</div><div class="flex items-center gap-space-md"><span class="text-secondary flex items-center gap-space-2xs"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Scrapers Online: DOU, Djinni, Robota.ua, LinkedIn</span><span>Кеш оновлено: 17:43:04</span></div></div></footer></body></html>

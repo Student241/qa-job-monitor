@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="uk"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-bright": "#31394d", "on-tertiary-container": "#613b00", "inverse-surface": "#dae2fd", "on-secondary-fixed": "#002113", "on-primary-fixed": "#001e2c", "tertiary-fixed-dim": "#ffb95f", "surface-container": "#171f33", "on-surface": "#dae2fd", "surface-container-high": "#222a3d", "surface": "#0b1326", "on-surface-variant": "#bdc8d1", "on-primary-fixed-variant": "#004c69", "surface-container-highest": "#2d3449", "on-secondary-container": "#00311f", "outline-variant": "#3e484f", "on-primary": "#00354a", "primary": "#8ed5ff", "tertiary-fixed": "#ffddb8", "surface-tint": "#7bd0ff", "secondary-container": "#00a572", "on-tertiary": "#472a00", "on-secondary": "#003824", "error-container": "#93000a", "surface-dim": "#0b1326", "tertiary-container": "#f59e0b", "on-tertiary-fixed-variant": "#653e00", "surface-container-low": "#131b2e", "on-secondary-fixed-variant": "#005236", "on-error": "#690005", "tertiary": "#ffc174", "surface-variant": "#2d3449", "inverse-on-surface": "#283044", "secondary": "#4edea3", "primary-fixed": "#c4e7ff", "surface-container-lowest": "#060e20", "secondary-fixed-dim": "#4edea3", "primary-container": "#38bdf8", "inverse-primary": "#00668a", "error": "#ffb4ab", "on-background": "#dae2fd", "primary-fixed-dim": "#7bd0ff", "on-tertiary-fixed": "#2a1700", "background": "#0b1326", "outline": "#87929a", "secondary-fixed": "#6ffbbe", "on-primary-container": "#004965", "on-error-container": "#ffdad6" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-xs": "0.25rem", "margin": "1.25rem", "gutter": "0.75rem", "space-lg": "1.25rem", "space-2xs": "0.125rem", "space-2xl": "2.5rem", "space-md": "0.75rem", "space-xl": "1.75rem", "space-sm": "0.5rem" }, "fontFamily": { "display-lg": [ "Geist" ], "stat-metric": [ "JetBrains Mono" ], "headline-sm": [ "Geist" ], "label-code": [ "JetBrains Mono" ], "body-sm": [ "Geist" ], "headline-md": [ "Geist" ], "label-tag": [ "Geist" ], "body-md": [ "Geist" ] }, "fontSize": { "display-lg": [ "30px", { "lineHeight": "38px", "letterSpacing": "-0.03em", "fontWeight": "600" } ], "stat-metric": [ "22px", { "lineHeight": "26px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "headline-sm": [ "16px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "label-code": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" } ], "body-sm": [ "12px", { "lineHeight": "16px", "fontWeight": "400" } ], "headline-md": [ "20px", { "lineHeight": "28px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "label-tag": [ "11px", { "lineHeight": "14px", "fontWeight": "500" } ], "body-md": [ "13px", { "lineHeight": "18px", "fontWeight": "400" } ] } } } };</script></head><body class="bg-background font-body-md text-on-surface antialiased min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.25)]"><div class="h-20 w-full px-margin flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-sm"><div class="w-2.5 h-2.5 rounded-full bg-secondary shadow-[0_0_8px_rgba(78,222,163,0.6)] animate-pulse"></div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[20px]">radar</span><span class="font-headline-sm text-headline-sm tracking-tight text-on-surface">QA Jobs Monitor</span></div><div class="flex items-center gap-space-xs font-label-code text-label-code text-on-surface-variant"><span class="text-primary">Petro Antonov</span><span>•</span><span>07.10.2026, 17:43:04</span><span>•</span><span class="text-on-surface font-semibold">1247 вакансій</span><span class="text-outline">(вилучено дублів: 1087)</span></div></div></div><nav class="hidden xl:flex items-center gap-space-xs ml-space-md p-space-2xs bg-surface-container-low rounded-xl" data-active-classes="bg-surface-container-high text-primary font-semibold"><a aria-current="page" class="px-space-md py-space-xs transition-colors rounded-lg bg-surface-container-high text-primary font-semibold" data-path="vacancies-table" href="#">Вакансії (Таблиця)</a><a class="px-space-md py-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-body-sm text-body-sm" data-path="scanner-settings-profiles" href="#">Налаштування сканнера (Профілі)</a><a class="px-space-md py-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-body-sm text-body-sm" data-path="viewed-archive" href="#">Переглянуті</a><a class="px-space-md py-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-body-sm text-body-sm" data-path="applied-pipeline" href="#">Подані</a><a class="px-space-md py-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg font-body-sm text-body-sm" data-path="saved-later" href="#">Пізніше</a></nav></div><div class="flex items-center gap-space-sm"><div class="hidden md:flex items-center gap-space-xs"><div class="flex items-center gap-space-xs px-space-sm py-space-2xs rounded-lg bg-surface-container-low text-on-surface-variant font-label-code text-label-code"><span class="material-symbols-outlined text-[14px]">visibility</span><span>Переглянуті: 428</span></div><div class="flex items-center gap-space-xs px-space-sm py-space-2xs rounded-lg bg-secondary-container/20 text-secondary font-label-code text-label-code"><span class="material-symbols-outlined text-[14px]">check_circle</span><span>Подані (0)</span></div><div class="flex items-center gap-space-xs px-space-sm py-space-2xs rounded-lg bg-tertiary-container/20 text-tertiary font-label-code text-label-code"><span class="material-symbols-outlined text-[14px]">star</span><span>Пізніше (14)</span></div></div><button class="flex items-center gap-space-xs px-space-md py-space-xs bg-primary text-on-primary rounded-xl font-label-tag text-label-tag font-semibold shadow-[0_0_12px_rgba(56,189,248,0.25)] hover:bg-primary-container hover:text-on-primary-container transition-all"><span class="material-symbols-outlined text-[16px]">sync</span><span>Синхронізувати все</span></button><div class="flex items-center gap-space-xs pl-space-xs"><button class="w-8 h-8 rounded-xl bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[18px]">tune</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-20 bg-background"><div class="flex flex-col w-full pb-space-2xl">
+<!-- Telemetry Sub-Bar / Fast Stats Bar -->
+<div class="px-margin pt-space-lg pb-space-md flex flex-col xl:flex-row gap-space-lg items-stretch">
+<!-- Left: Numerical KPI Matrix -->
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-space-sm flex-1">
+<!-- Total -->
+<div class="bg-surface-container-low/80 backdrop-blur-md rounded-xl p-space-md flex flex-col justify-between shadow-sm relative overflow-hidden group hover:bg-surface-container transition-all">
+<div class="absolute -right-4 -bottom-4 w-16 h-16 rounded-full bg-primary/5 pointer-events-none group-hover:scale-150 transition-transform"></div>
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-tag text-label-tag tracking-wider uppercase">Всього</span>
+<span class="material-symbols-outlined text-[16px] text-outline">database</span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-stat-metric text-display-lg text-on-surface tracking-tight">1 247</span>
+<span class="font-label-code text-label-code text-outline">raw</span>
+</div>
+<div class="mt-space-xs font-label-code text-[10px] text-outline flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>Всі зпарсені індекси</span>
+</div>
+</div>
+<!-- Shown -->
+<div class="bg-surface-container-low/80 backdrop-blur-md rounded-xl p-space-md flex flex-col justify-between shadow-sm relative overflow-hidden group hover:bg-surface-container transition-all">
+<div class="absolute -right-4 -bottom-4 w-16 h-16 rounded-full bg-primary-container/10 pointer-events-none group-hover:scale-150 transition-transform"></div>
+<div class="flex items-center justify-between text-primary mb-space-xs">
+<span class="font-label-tag text-label-tag tracking-wider uppercase font-semibold">Показано</span>
+<span class="material-symbols-outlined text-[16px] text-primary">visibility</span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-stat-metric text-display-lg text-primary tracking-tight">897</span>
+<span class="font-label-code text-label-code text-primary/70">71.9%</span>
+</div>
+<div class="mt-space-xs font-label-code text-[10px] text-on-surface-variant flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span>Після дедуплікації</span>
+</div>
+</div>
+<!-- Applied -->
+<div class="bg-surface-container-low/80 backdrop-blur-md rounded-xl p-space-md flex flex-col justify-between shadow-sm relative overflow-hidden group hover:bg-surface-container transition-all">
+<div class="absolute -right-4 -bottom-4 w-16 h-16 rounded-full bg-secondary/10 pointer-events-none group-hover:scale-150 transition-transform"></div>
+<div class="flex items-center justify-between text-secondary mb-space-xs">
+<span class="font-label-tag text-label-tag tracking-wider uppercase font-semibold">Подано</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">task_alt</span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-stat-metric text-display-lg text-secondary tracking-tight">0</span>
+<span class="font-label-code text-label-code text-outline">активних</span>
+</div>
+<div class="mt-space-xs font-label-code text-[10px] text-outline flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-surface-bright"></span>
+<span>Пайплайн пустий</span>
+</div>
+</div>
+<!-- Rejected -->
+<div class="bg-surface-container-low/80 backdrop-blur-md rounded-xl p-space-md flex flex-col justify-between shadow-sm relative overflow-hidden group hover:bg-surface-container transition-all">
+<div class="absolute -right-4 -bottom-4 w-16 h-16 rounded-full bg-error/10 pointer-events-none group-hover:scale-150 transition-transform"></div>
+<div class="flex items-center justify-between text-error mb-space-xs">
+<span class="font-label-tag text-label-tag tracking-wider uppercase font-semibold">Відхилено</span>
+<span class="material-symbols-outlined text-[16px] text-error">cancel</span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-stat-metric text-display-lg text-error tracking-tight">10</span>
+<span class="font-label-code text-label-code text-error/60">blacklist</span>
+</div>
+<div class="mt-space-xs font-label-code text-[10px] text-outline flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+<span>Невідповідність стеку</span>
+</div>
+</div>
+<!-- Saved Later -->
+<div class="bg-surface-container-low/80 backdrop-blur-md rounded-xl p-space-md flex flex-col justify-between shadow-sm relative overflow-hidden group hover:bg-surface-container transition-all col-span-2 sm:col-span-1">
+<div class="absolute -right-4 -bottom-4 w-16 h-16 rounded-full bg-tertiary-container/10 pointer-events-none group-hover:scale-150 transition-transform"></div>
+<div class="flex items-center justify-between text-tertiary mb-space-xs">
+<span class="font-label-tag text-label-tag tracking-wider uppercase font-semibold">Пізніше</span>
+<span class="material-symbols-outlined text-[16px] text-tertiary">bookmark</span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-stat-metric text-display-lg text-tertiary tracking-tight">1</span>
+<span class="font-label-code text-label-code text-tertiary/70">зірочка</span>
+</div>
+<div class="mt-space-xs font-label-code text-[10px] text-on-surface-variant flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+<span>Високий пріоритет</span>
+</div>
+</div>
+</div>
+<!-- Right: Sources Distribution Aggregation Panel -->
+<div class="bg-surface-container-low/90 backdrop-blur-md rounded-xl p-space-md shadow-sm xl:w-[460px] flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[16px]">equalizer</span>
+<span class="font-label-tag text-label-tag uppercase font-semibold text-on-surface tracking-wider">Розподіл джерел (10 хабів)</span>
+</div>
+<span class="font-label-code text-label-code text-outline">активне оновлення</span>
+</div>
+<div class="grid grid-cols-2 gap-x-space-md gap-y-1.5 mt-space-2xs">
+<!-- justjoin -->
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between font-label-code text-label-code">
+<span class="text-on-surface hover:text-primary transition-colors cursor-pointer">justjoin</span>
+<span class="text-secondary font-semibold">409</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 85%;"></div>
+</div>
+</div>
+<!-- pracuj -->
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between font-label-code text-label-code">
+<span class="text-on-surface hover:text-primary transition-colors cursor-pointer">pracuj</span>
+<span class="text-primary font-semibold">205</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 48%;"></div>
+</div>
+</div>
+<!-- solidjobs -->
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between font-label-code text-label-code">
+<span class="text-on-surface hover:text-primary transition-colors cursor-pointer">solidjobs</span>
+<span class="text-on-surface font-semibold">155</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-outline rounded-full" style="width: 36%;"></div>
+</div>
+</div>
+<!-- nofluffjobs -->
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between font-label-code text-label-code">
+<span class="text-on-surface hover:text-primary transition-colors cursor-pointer">nofluffjobs</span>
+<span class="text-on-surface font-semibold">132</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-outline rounded-full" style="width: 31%;"></div>
+</div>
+</div>
+<!-- workua -->
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between font-label-code text-label-code">
+<span class="text-on-surface hover:text-primary transition-colors cursor-pointer">workua</span>
+<span class="text-on-surface font-semibold">121</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-outline rounded-full" style="width: 28%;"></div>
+</div>
+</div>
+<!-- djinni -->
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between font-label-code text-label-code">
+<span class="text-on-surface hover:text-primary transition-colors cursor-pointer">djinni</span>
+<span class="text-primary-container font-semibold">88</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 21%;"></div>
+</div>
+</div>
+<!-- dou -->
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between font-label-code text-label-code">
+<span class="text-on-surface hover:text-primary transition-colors cursor-pointer">dou</span>
+<span class="text-on-surface font-semibold">60</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-surface-bright rounded-full" style="width: 14%;"></div>
+</div>
+</div>
+<!-- robotaua -->
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between font-label-code text-label-code">
+<span class="text-on-surface hover:text-primary transition-colors cursor-pointer">robotaua</span>
+<span class="text-on-surface font-semibold">56</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-surface-bright rounded-full" style="width: 13%;"></div>
+</div>
+</div>
+<!-- rocketjobs & ministryoftesting -->
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between font-label-code text-label-code">
+<span class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer">rocketjobs</span>
+<span class="text-on-surface-variant font-semibold">20</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-surface-bright rounded-full" style="width: 6%;"></div>
+</div>
+</div>
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between font-label-code text-label-code">
+<span class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer">ministryoftesting</span>
+<span class="text-on-surface-variant font-semibold">1</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-secondary-fixed-dim rounded-full" style="width: 2%;"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Command Center: Filters, Search, and Switches -->
+<div class="px-margin py-space-xs sticky top-20 z-40 bg-surface/95 backdrop-blur-md shadow-md">
+<div class="bg-surface-container-low rounded-xl p-space-sm flex flex-col gap-space-sm">
+<!-- Upper Search Row -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<!-- Live Search Field -->
+<div class="flex-1 min-w-[280px] relative">
+<div class="absolute inset-y-0 left-0 pl-space-sm flex items-center pointer-events-none text-primary">
+<span class="material-symbols-outlined text-[18px]">search</span>
+</div>
+<input class="w-full pl-9 pr-space-md py-1.5 bg-surface-container-lowest rounded-lg font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-high transition-colors" placeholder="Пошук за назвою, компанією, технологіями..." type="text"/>
+<div class="absolute inset-y-0 right-0 pr-space-sm flex items-center pointer-events-none">
+<span class="font-label-code text-[10px] text-outline bg-surface-container px-1 rounded">⌘K</span>
+</div>
+</div>
+<!-- Mode Selectors: Всі / Manual / Auto -->
+<div class="flex items-center bg-surface-container-lowest p-space-2xs rounded-lg">
+<button class="px-space-sm py-1 rounded-md font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors">
+            Всі
+          </button>
+<button class="px-space-sm py-1 rounded-md font-body-sm text-body-sm bg-secondary-container text-on-secondary font-semibold shadow-sm flex items-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[14px]">front_hand</span>
+<span>Manual</span>
+</button>
+<button class="px-space-sm py-1 rounded-md font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface flex items-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[14px]">smart_toy</span>
+<span>Auto</span>
+</button>
+</div>
+<!-- Dropdowns Pill Cluster -->
+<div class="flex flex-wrap items-center gap-space-xs">
+<!-- Hub Dropdown -->
+<div class="relative inline-block text-left">
+<button class="flex items-center gap-1 px-space-sm py-1.5 bg-surface-container-highest/60 hover:bg-surface-container-highest rounded-lg font-body-sm text-body-sm text-on-surface transition-colors">
+<span>Всі джерела</span>
+<span class="material-symbols-outlined text-[16px] text-outline">expand_more</span>
+</button>
+</div>
+<!-- Profile Dropdown -->
+<div class="relative inline-block text-left">
+<button class="flex items-center gap-1 px-space-sm py-1.5 bg-surface-container-highest/60 hover:bg-surface-container-highest rounded-lg font-body-sm text-body-sm text-on-surface transition-colors">
+<span>Всі профілі</span>
+<span class="material-symbols-outlined text-[16px] text-outline">expand_more</span>
+</button>
+</div>
+<!-- Date Dropdown -->
+<div class="relative inline-block text-left">
+<button class="flex items-center gap-1 px-space-sm py-1.5 bg-surface-container-highest/60 hover:bg-surface-container-highest rounded-lg font-body-sm text-body-sm text-on-surface transition-colors">
+<span>Будь-яка дата</span>
+<span class="material-symbols-outlined text-[16px] text-outline">expand_more</span>
+</button>
+</div>
+<!-- Salary Dropdown -->
+<div class="relative inline-block text-left">
+<button class="flex items-center gap-1 px-space-sm py-1.5 bg-surface-container-highest/60 hover:bg-surface-container-highest rounded-lg font-body-sm text-body-sm text-on-surface transition-colors">
+<span>Будь-яка зарплата</span>
+<span class="material-symbols-outlined text-[16px] text-outline">expand_more</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Lower Toggles & Dynamic Counters -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-space-2xs text-on-surface-variant font-label-code text-label-code">
+<!-- Boolean Filters -->
+<div class="flex flex-wrap items-center gap-space-md">
+<label class="flex items-center gap-1.5 cursor-pointer hover:text-on-surface transition-colors select-none">
+<input class="w-3.5 h-3.5 rounded bg-surface-container-highest accent-primary" type="checkbox"/>
+<span>Remote</span>
+</label>
+<label class="flex items-center gap-1.5 cursor-pointer hover:text-on-surface transition-colors select-none">
+<input class="w-3.5 h-3.5 rounded bg-surface-container-highest accent-primary" type="checkbox"/>
+<span>Сховати переглянуті</span>
+</label>
+<label class="flex items-center gap-1.5 cursor-pointer hover:text-on-surface transition-colors select-none">
+<input class="w-3.5 h-3.5 rounded bg-surface-container-highest accent-primary" type="checkbox"/>
+<span>Тільки подані</span>
+</label>
+<label class="flex items-center gap-1.5 cursor-pointer text-error/90 hover:text-error transition-colors select-none font-semibold">
+<input checked="" class="w-3.5 h-3.5 rounded bg-surface-container-highest accent-error" type="checkbox"/>
+<span>Сховати ✕</span>
+</label>
+<button class="flex items-center gap-1 px-space-sm py-0.5 rounded-md bg-surface-container hover:bg-surface-container-high text-primary transition-colors">
+<span class="material-symbols-outlined text-[13px]">policy</span>
+<span>Перевірити з відхиленими</span>
+</button>
+</div>
+<!-- Scope Counter Indicator -->
+<div class="flex items-center gap-space-xs font-semibold">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="text-on-surface">897</span>
+<span class="text-outline">/</span>
+<span class="text-outline">1247 вакансій</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Primary Vacancy Data Matrix -->
+<div class="px-margin mt-space-md w-full overflow-x-auto">
+<div class="min-w-[1240px] bg-surface-container-lowest rounded-xl shadow-lg overflow-hidden">
+<table class="w-full text-left border-collapse">
+<!-- Table Head -->
+<thead>
+<tr class="bg-surface-container-high/90 text-on-surface-variant font-label-code text-[11px] uppercase tracking-wider select-none">
+<th class="py-2.5 px-space-sm w-10 text-center font-semibold">#</th>
+<th class="py-2.5 px-space-xs w-20 text-center font-semibold">
+<div class="flex items-center justify-center gap-1 text-[13px]">
+<span class="text-secondary">✓</span>
+<span class="text-error">✕</span>
+<span class="text-tertiary">★</span>
+</div>
+</th>
+<th class="py-2.5 px-space-sm w-28 font-semibold">Джерело</th>
+<th class="py-2.5 px-space-sm font-semibold">Посада</th>
+<th class="py-2.5 px-space-sm w-44 font-semibold">Компанія</th>
+<th class="py-2.5 px-space-sm w-48 font-semibold">Зарплата</th>
+<th class="py-2.5 px-space-sm w-24 font-semibold">USD mid</th>
+<th class="py-2.5 px-space-sm w-20 font-semibold">Тип</th>
+<th class="py-2.5 px-space-sm w-36 font-semibold">Локація</th>
+<th class="py-2.5 px-space-sm w-20 font-semibold text-center">Дата</th>
+<th class="py-2.5 px-space-sm font-semibold">Технології</th>
+</tr>
+</thead>
+<!-- Table Body -->
+<tbody class="divide-y divide-surface-container-high/40 font-body-sm text-body-sm">
+<!-- Row 1: #9 (Starred row, Yard Corporate) -->
+<tr class="bg-surface-container-low/90 hover:bg-surface-container transition-colors group">
+<td class="py-space-sm px-space-sm text-center font-label-code text-on-surface-variant font-semibold">9</td>
+<td class="py-space-sm px-space-xs text-center">
+<div class="flex items-center justify-center gap-1">
+<button class="w-5 h-5 rounded hover:bg-secondary-container/20 text-on-surface-variant hover:text-secondary flex items-center justify-center transition-colors" title="Податись">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-error-container/20 text-on-surface-variant hover:text-error flex items-center justify-center transition-colors" title="Відхилити">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+<button class="w-5 h-5 rounded bg-tertiary-container/30 text-tertiary flex items-center justify-center transition-colors" title="Зберегти на потім">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</button>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded font-label-code text-[10px] uppercase font-bold tracking-wider bg-secondary-container/20 text-secondary">justjoin</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1.5 flex-wrap">
+<a class="font-headline-sm text-body-md font-semibold text-primary hover:underline" href="#">Senior QA Engineer (Python)</a>
+<span class="font-label-code text-[11px] text-outline">[testing]</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm font-body-md text-on-surface font-medium">Yard Corporate</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded bg-secondary-container/20 text-secondary font-label-code text-label-code font-bold">30 000–45 000 PLN</span>
+</td>
+<td class="py-space-sm px-space-sm font-label-code text-label-code text-on-surface font-semibold">$9 921</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-code text-[10px] text-on-surface-variant">hybrid</span>
+</td>
+<td class="py-space-sm px-space-sm text-on-surface-variant">Warszawa</td>
+<td class="py-space-sm px-space-sm text-center">
+<span class="px-1.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-code text-[10px] font-bold">5d</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-wrap gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">QA</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-primary font-label-code text-[10px]">Python</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">CI/CD</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">Git</span>
+</div>
+</td>
+</tr>
+<!-- Row 2: #18 (dmTECH Polska) -->
+<tr class="bg-surface/50 hover:bg-surface-container transition-colors group">
+<td class="py-space-sm px-space-sm text-center font-label-code text-on-surface-variant font-semibold">18</td>
+<td class="py-space-sm px-space-xs text-center">
+<div class="flex items-center justify-center gap-1">
+<button class="w-5 h-5 rounded hover:bg-secondary-container/20 text-on-surface-variant hover:text-secondary flex items-center justify-center transition-colors" title="Податись">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-error-container/20 text-on-surface-variant hover:text-error flex items-center justify-center transition-colors" title="Відхилити">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-tertiary-container/20 text-on-surface-variant hover:text-tertiary flex items-center justify-center transition-colors" title="Зберегти на потім">
+<span class="material-symbols-outlined text-[14px]">star</span>
+</button>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded font-label-code text-[10px] uppercase font-bold tracking-wider bg-secondary-container/20 text-secondary">justjoin</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1.5 flex-wrap">
+<a class="font-headline-sm text-body-md font-semibold text-primary hover:underline" href="#">QA Architect z j. niemieckim - Intralogistics (B2B)</a>
+<span class="font-label-code text-[11px] text-outline">[testing]</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm font-body-md text-on-surface font-medium">dmTECH Polska</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded bg-secondary-container/20 text-secondary font-label-code text-label-code font-bold">25 200–36 960 PLN</span>
+</td>
+<td class="py-space-sm px-space-sm font-label-code text-label-code text-on-surface font-semibold">$8 223</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-1.5 py-0.5 rounded bg-primary-container/20 font-label-code text-[10px] text-primary">remote</span>
+</td>
+<td class="py-space-sm px-space-sm text-on-surface-variant">Remote / Poland</td>
+<td class="py-space-sm px-space-sm text-center">
+<span class="px-1.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-code text-[10px] font-bold">4d</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-wrap gap-1 max-w-[280px]">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">Selenium</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-primary font-label-code text-[10px]">Playwright</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">CI/CD</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">Jenkins</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">GitLab</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">GitHub Actions</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">e2e testing</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">GitHub</span>
+</div>
+</td>
+</tr>
+<!-- Row 3: #20 (pracuj) -->
+<tr class="bg-surface-container-low/90 hover:bg-surface-container transition-colors group">
+<td class="py-space-sm px-space-sm text-center font-label-code text-on-surface-variant font-semibold">20</td>
+<td class="py-space-sm px-space-xs text-center">
+<div class="flex items-center justify-center gap-1">
+<button class="w-5 h-5 rounded hover:bg-secondary-container/20 text-on-surface-variant hover:text-secondary flex items-center justify-center transition-colors" title="Податись">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-error-container/20 text-on-surface-variant hover:text-error flex items-center justify-center transition-colors" title="Відхилити">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-tertiary-container/20 text-on-surface-variant hover:text-tertiary flex items-center justify-center transition-colors" title="Зберегти на потім">
+<span class="material-symbols-outlined text-[14px]">star</span>
+</button>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded font-label-code text-[10px] uppercase font-bold tracking-wider bg-primary-container/20 text-primary">pracuj</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1.5 flex-wrap">
+<a class="font-headline-sm text-body-md font-semibold text-primary hover:underline" href="#">QA / Manual Tester</a>
+<span class="font-label-code text-[11px] text-outline">[qa engineer]</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm font-body-md text-outline italic">Не вказано</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded bg-secondary-container/20 text-secondary font-label-code text-label-code font-bold">28 000–32 000 PLN</span>
+</td>
+<td class="py-space-sm px-space-sm font-label-code text-label-code text-on-surface font-semibold">$7 937</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-code text-[10px] text-outline">onsite</span>
+</td>
+<td class="py-space-sm px-space-sm text-on-surface-variant">Kraków</td>
+<td class="py-space-sm px-space-sm text-center">
+<span class="px-1.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-code text-[10px] font-bold">2d</span>
+</td>
+<td class="py-space-sm px-space-sm text-outline font-label-code text-[11px]">—</td>
+</tr>
+<!-- Row 4: #21 (nofluffjobs dmTECH) -->
+<tr class="bg-surface/50 hover:bg-surface-container transition-colors group">
+<td class="py-space-sm px-space-sm text-center font-label-code text-on-surface-variant font-semibold">21</td>
+<td class="py-space-sm px-space-xs text-center">
+<div class="flex items-center justify-center gap-1">
+<button class="w-5 h-5 rounded hover:bg-secondary-container/20 text-on-surface-variant hover:text-secondary flex items-center justify-center transition-colors" title="Податись">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-error-container/20 text-on-surface-variant hover:text-error flex items-center justify-center transition-colors" title="Відхилити">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-tertiary-container/20 text-on-surface-variant hover:text-tertiary flex items-center justify-center transition-colors" title="Зберегти на потім">
+<span class="material-symbols-outlined text-[14px]">star</span>
+</button>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded font-label-code text-[10px] uppercase font-bold tracking-wider bg-outline-variant/40 text-on-surface">nofluffjobs</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1.5 flex-wrap">
+<a class="font-headline-sm text-body-md font-semibold text-primary hover:underline" href="#">QA Architect z j. niemieckim - Intralogistics (B2B)</a>
+<span class="font-label-code text-[11px] text-outline">[testing]</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm font-body-md text-on-surface font-medium">dmTECH</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1">
+<span class="px-2 py-0.5 rounded bg-secondary-container/20 text-secondary font-label-code text-label-code font-bold">150–220 PLN/godz.</span>
+<span class="material-symbols-outlined text-[14px] text-secondary">verified</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm font-label-code text-label-code text-on-surface font-semibold">$7 831</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-1.5 py-0.5 rounded bg-primary-container/20 font-label-code text-[10px] text-primary">remote</span>
+</td>
+<td class="py-space-sm px-space-sm text-on-surface-variant">Remote / Poland</td>
+<td class="py-space-sm px-space-sm text-center">
+<span class="px-1.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-code text-[10px] font-bold">6d</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">Selenium</span>
+</td>
+</tr>
+<!-- Row 5: #22 (Senior CMS QA Engineer - Warsaw) -->
+<tr class="bg-surface-container-low/90 hover:bg-surface-container transition-colors group">
+<td class="py-space-sm px-space-sm text-center font-label-code text-on-surface-variant font-semibold">22</td>
+<td class="py-space-sm px-space-xs text-center">
+<div class="flex items-center justify-center gap-1">
+<button class="w-5 h-5 rounded hover:bg-secondary-container/20 text-on-surface-variant hover:text-secondary flex items-center justify-center transition-colors" title="Податись">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-error-container/20 text-on-surface-variant hover:text-error flex items-center justify-center transition-colors" title="Відхилити">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-tertiary-container/20 text-on-surface-variant hover:text-tertiary flex items-center justify-center transition-colors" title="Зберегти на потім">
+<span class="material-symbols-outlined text-[14px]">star</span>
+</button>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded font-label-code text-[10px] uppercase font-bold tracking-wider bg-secondary-container/20 text-secondary">justjoin</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1.5 flex-wrap">
+<a class="font-headline-sm text-body-md font-semibold text-primary hover:underline" href="#">Senior CMS QA Engineer - Warsaw - Poland</a>
+<span class="font-label-code text-[11px] text-outline">[testing]</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm font-body-md text-on-surface font-medium">StrategicsIQ</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded bg-secondary-container/20 text-secondary font-label-code text-label-code font-bold">27 300–31 500 PLN</span>
+</td>
+<td class="py-space-sm px-space-sm font-label-code text-label-code text-on-surface font-semibold">$7 778</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-code text-[10px] text-on-surface-variant">hybrid</span>
+</td>
+<td class="py-space-sm px-space-sm text-on-surface-variant">Warsaw</td>
+<td class="py-space-sm px-space-sm text-center">
+<span class="px-1.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-code text-[10px] font-bold">5d</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-wrap gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">CMS</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-primary font-label-code text-[10px]">Python</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">Web API</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">Jenkins</span>
+</div>
+</td>
+</tr>
+<!-- Row 6: #23 (Mid QA Engineer - Green Minds) -->
+<tr class="bg-surface/50 hover:bg-surface-container transition-colors group">
+<td class="py-space-sm px-space-sm text-center font-label-code text-on-surface-variant font-semibold">23</td>
+<td class="py-space-sm px-space-xs text-center">
+<div class="flex items-center justify-center gap-1">
+<button class="w-5 h-5 rounded hover:bg-secondary-container/20 text-on-surface-variant hover:text-secondary flex items-center justify-center transition-colors" title="Податись">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-error-container/20 text-on-surface-variant hover:text-error flex items-center justify-center transition-colors" title="Відхилити">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-tertiary-container/20 text-on-surface-variant hover:text-tertiary flex items-center justify-center transition-colors" title="Зберегти на потім">
+<span class="material-symbols-outlined text-[14px]">star</span>
+</button>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded font-label-code text-[10px] uppercase font-bold tracking-wider bg-secondary-container/20 text-secondary">justjoin</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1.5 flex-wrap">
+<a class="font-headline-sm text-body-md font-semibold text-primary hover:underline" href="#">Mid QA Engineer</a>
+<span class="font-label-code text-[11px] text-outline">[testing]</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm font-body-md text-on-surface font-medium">Green Minds sp.zo.o.</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded bg-secondary-container/20 text-secondary font-label-code text-label-code font-bold">28 560–30 240 PLN</span>
+</td>
+<td class="py-space-sm px-space-sm font-label-code text-label-code text-on-surface font-semibold">$7 778</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-1.5 py-0.5 rounded bg-primary-container/20 font-label-code text-[10px] text-primary">remote</span>
+</td>
+<td class="py-space-sm px-space-sm text-on-surface-variant">Remote / Poland</td>
+<td class="py-space-sm px-space-sm text-center">
+<span class="px-1.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-code text-[10px] font-bold">6d</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-wrap gap-1 max-w-[280px]">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">Selenium</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">Cucumber</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">Java</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">AI</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">Agile</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">BDD</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">CI/CD</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">ISTQB</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">Azure</span>
+</div>
+</td>
+</tr>
+<!-- Row 7: #24 (Senior Test Lead - j-labs) -->
+<tr class="bg-surface-container-low/90 hover:bg-surface-container transition-colors group">
+<td class="py-space-sm px-space-sm text-center font-label-code text-on-surface-variant font-semibold">24</td>
+<td class="py-space-sm px-space-xs text-center">
+<div class="flex items-center justify-center gap-1">
+<button class="w-5 h-5 rounded hover:bg-secondary-container/20 text-on-surface-variant hover:text-secondary flex items-center justify-center transition-colors" title="Податись">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-error-container/20 text-on-surface-variant hover:text-error flex items-center justify-center transition-colors" title="Відхилити">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-tertiary-container/20 text-on-surface-variant hover:text-tertiary flex items-center justify-center transition-colors" title="Зберегти на потім">
+<span class="material-symbols-outlined text-[14px]">star</span>
+</button>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded font-label-code text-[10px] uppercase font-bold tracking-wider bg-outline-variant/40 text-on-surface">solidjobs</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1.5 flex-wrap">
+<a class="font-headline-sm text-body-md font-semibold text-primary hover:underline" href="#">Senior Test Lead</a>
+<span class="font-label-code text-[11px] text-outline">[TestAutomationEngineer]</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm font-body-md text-on-surface font-medium">j-labs</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded bg-secondary-container/20 text-secondary font-label-code text-label-code font-bold">26 900–31 900 PLN</span>
+</td>
+<td class="py-space-sm px-space-sm font-label-code text-label-code text-on-surface font-semibold">$7 778</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-code text-[10px] text-outline">onsite</span>
+</td>
+<td class="py-space-sm px-space-sm text-on-surface-variant">Kraków</td>
+<td class="py-space-sm px-space-sm text-center">
+<span class="px-1.5 py-0.5 rounded-full bg-error-container/30 text-error font-label-code text-[10px] font-bold">30+d</span>
+</td>
+<td class="py-space-sm px-space-sm text-outline font-label-code text-[11px]">—</td>
+</tr>
+<!-- Row 8: #27 (Senior QA Engineer Remote - j-labs) -->
+<tr class="bg-surface/50 hover:bg-surface-container transition-colors group">
+<td class="py-space-sm px-space-sm text-center font-label-code text-on-surface-variant font-semibold">27</td>
+<td class="py-space-sm px-space-xs text-center">
+<div class="flex items-center justify-center gap-1">
+<button class="w-5 h-5 rounded hover:bg-secondary-container/20 text-on-surface-variant hover:text-secondary flex items-center justify-center transition-colors" title="Податись">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-error-container/20 text-on-surface-variant hover:text-error flex items-center justify-center transition-colors" title="Відхилити">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-tertiary-container/20 text-on-surface-variant hover:text-tertiary flex items-center justify-center transition-colors" title="Зберегти на потім">
+<span class="material-symbols-outlined text-[14px]">star</span>
+</button>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded font-label-code text-[10px] uppercase font-bold tracking-wider bg-outline-variant/40 text-on-surface">solidjobs</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1.5 flex-wrap">
+<a class="font-headline-sm text-body-md font-semibold text-primary hover:underline" href="#">Senior QA Engineer (Remote)</a>
+<span class="font-label-code text-[11px] text-outline">[TestAutomationEngineer]</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm font-body-md text-on-surface font-medium">j-labs</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded bg-secondary-container/20 text-secondary font-label-code text-label-code font-bold">26 900–30 200 PLN</span>
+</td>
+<td class="py-space-sm px-space-sm font-label-code text-label-code text-on-surface font-semibold">$7 553</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-1.5 py-0.5 rounded bg-primary-container/20 font-label-code text-[10px] text-primary">remote</span>
+</td>
+<td class="py-space-sm px-space-sm text-on-surface-variant">Kraków</td>
+<td class="py-space-sm px-space-sm text-center">
+<span class="px-1.5 py-0.5 rounded-full bg-error-container/30 text-error font-label-code text-[10px] font-bold">30+d</span>
+</td>
+<td class="py-space-sm px-space-sm text-outline font-label-code text-[11px]">—</td>
+</tr>
+<!-- Row 9: #28 (Test Engineer Remote - ITELENCE) -->
+<tr class="bg-surface-container-low/90 hover:bg-surface-container transition-colors group">
+<td class="py-space-sm px-space-sm text-center font-label-code text-on-surface-variant font-semibold">28</td>
+<td class="py-space-sm px-space-xs text-center">
+<div class="flex items-center justify-center gap-1">
+<button class="w-5 h-5 rounded hover:bg-secondary-container/20 text-on-surface-variant hover:text-secondary flex items-center justify-center transition-colors" title="Податись">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-error-container/20 text-on-surface-variant hover:text-error flex items-center justify-center transition-colors" title="Відхилити">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-tertiary-container/20 text-on-surface-variant hover:text-tertiary flex items-center justify-center transition-colors" title="Зберегти на потім">
+<span class="material-symbols-outlined text-[14px]">star</span>
+</button>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded font-label-code text-[10px] uppercase font-bold tracking-wider bg-outline-variant/40 text-on-surface">solidjobs</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1.5 flex-wrap">
+<a class="font-headline-sm text-body-md font-semibold text-primary hover:underline" href="#">Test Engineer (Remote)</a>
+<span class="font-label-code text-[11px] text-outline">[TestAutomationEngineer]</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm font-body-md text-on-surface font-medium">ITELENCE</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded bg-secondary-container/20 text-secondary font-label-code text-label-code font-bold">25 200–31 900 PLN</span>
+</td>
+<td class="py-space-sm px-space-sm font-label-code text-label-code text-on-surface font-semibold">$7 553</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-1.5 py-0.5 rounded bg-primary-container/20 font-label-code text-[10px] text-primary">remote</span>
+</td>
+<td class="py-space-sm px-space-sm text-on-surface-variant">Warszawa</td>
+<td class="py-space-sm px-space-sm text-center">
+<span class="px-1.5 py-0.5 rounded-full bg-error-container/30 text-error font-label-code text-[10px] font-bold">30+d</span>
+</td>
+<td class="py-space-sm px-space-sm text-outline font-label-code text-[11px]">—</td>
+</tr>
+<!-- Row 10: #29 (DWH QA Tester - Ework Group) -->
+<tr class="bg-surface/50 hover:bg-surface-container transition-colors group">
+<td class="py-space-sm px-space-sm text-center font-label-code text-on-surface-variant font-semibold">29</td>
+<td class="py-space-sm px-space-xs text-center">
+<div class="flex items-center justify-center gap-1">
+<button class="w-5 h-5 rounded hover:bg-secondary-container/20 text-on-surface-variant hover:text-secondary flex items-center justify-center transition-colors" title="Податись">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-error-container/20 text-on-surface-variant hover:text-error flex items-center justify-center transition-colors" title="Відхилити">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-tertiary-container/20 text-on-surface-variant hover:text-tertiary flex items-center justify-center transition-colors" title="Зберегти на потім">
+<span class="material-symbols-outlined text-[14px]">star</span>
+</button>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded font-label-code text-[10px] uppercase font-bold tracking-wider bg-outline-variant/40 text-on-surface">nofluffjobs</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1.5 flex-wrap">
+<a class="font-headline-sm text-body-md font-semibold text-primary hover:underline" href="#">DWH QA Tester (Snowflake &amp; AWS)</a>
+<span class="font-label-code text-[11px] text-outline">[testing]</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm font-body-md text-on-surface font-medium">Ework Group</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1">
+<span class="px-2 py-0.5 rounded bg-secondary-container/20 text-secondary font-label-code text-label-code font-bold">160–195 PLN/godz.</span>
+<span class="material-symbols-outlined text-[14px] text-secondary">verified</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm font-label-code text-label-code text-on-surface font-semibold">$7 513</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-code text-[10px] text-on-surface-variant">hybrid</span>
+</td>
+<td class="py-space-sm px-space-sm text-on-surface-variant">Gdynia</td>
+<td class="py-space-sm px-space-sm text-center">
+<span class="px-1.5 py-0.5 rounded-full bg-error-container/30 text-error font-label-code text-[10px] font-bold">3тиж</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">Snowflake</span>
+</td>
+</tr>
+<!-- Row 11: #30 (QA Engineer - Shimi) -->
+<tr class="bg-surface-container-low/90 hover:bg-surface-container transition-colors group">
+<td class="py-space-sm px-space-sm text-center font-label-code text-on-surface-variant font-semibold">30</td>
+<td class="py-space-sm px-space-xs text-center">
+<div class="flex items-center justify-center gap-1">
+<button class="w-5 h-5 rounded hover:bg-secondary-container/20 text-on-surface-variant hover:text-secondary flex items-center justify-center transition-colors" title="Податись">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-error-container/20 text-on-surface-variant hover:text-error flex items-center justify-center transition-colors" title="Відхилити">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-tertiary-container/20 text-on-surface-variant hover:text-tertiary flex items-center justify-center transition-colors" title="Зберегти на потім">
+<span class="material-symbols-outlined text-[14px]">star</span>
+</button>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded font-label-code text-[10px] uppercase font-bold tracking-wider bg-secondary-container/20 text-secondary">justjoin</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1.5 flex-wrap">
+<a class="font-headline-sm text-body-md font-semibold text-primary hover:underline" href="#">QA Engineer (m/f/n)</a>
+<span class="font-label-code text-[11px] text-outline">[testing]</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm font-body-md text-on-surface font-medium">Shimi Sp. z o.o.</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded bg-secondary-container/20 text-secondary font-label-code text-label-code font-bold">26 880–29 400 PLN</span>
+</td>
+<td class="py-space-sm px-space-sm font-label-code text-label-code text-on-surface font-semibold">$7 445</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-1.5 py-0.5 rounded bg-primary-container/20 font-label-code text-[10px] text-primary">remote</span>
+</td>
+<td class="py-space-sm px-space-sm text-on-surface-variant">Remote / Poland</td>
+<td class="py-space-sm px-space-sm text-center">
+<span class="px-1.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-code text-[10px] font-bold">вчора</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-wrap gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-primary font-label-code text-[10px]">Python</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">QA</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-primary font-label-code text-[10px]">Playwright</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">PostgreSQL</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">SQL</span>
+</div>
+</td>
+</tr>
+<!-- Row 12: #32 (Quality Engineer - Avenga) -->
+<tr class="bg-surface/50 hover:bg-surface-container transition-colors group">
+<td class="py-space-sm px-space-sm text-center font-label-code text-on-surface-variant font-semibold">32</td>
+<td class="py-space-sm px-space-xs text-center">
+<div class="flex items-center justify-center gap-1">
+<button class="w-5 h-5 rounded hover:bg-secondary-container/20 text-on-surface-variant hover:text-secondary flex items-center justify-center transition-colors" title="Податись">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-error-container/20 text-on-surface-variant hover:text-error flex items-center justify-center transition-colors" title="Відхилити">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+<button class="w-5 h-5 rounded hover:bg-tertiary-container/20 text-on-surface-variant hover:text-tertiary flex items-center justify-center transition-colors" title="Зберегти на потім">
+<span class="material-symbols-outlined text-[14px]">star</span>
+</button>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded font-label-code text-[10px] uppercase font-bold tracking-wider bg-secondary-container/20 text-secondary">justjoin</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1.5 flex-wrap">
+<a class="font-headline-sm text-body-md font-semibold text-primary hover:underline" href="#">Quality Engineer</a>
+<span class="font-label-code text-[11px] text-outline">[testing]</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm font-body-md text-on-surface font-medium">Avenga</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-2 py-0.5 rounded bg-secondary-container/20 text-secondary font-label-code text-label-code font-bold">24 360–31 920 PLN</span>
+</td>
+<td class="py-space-sm px-space-sm font-label-code text-label-code text-on-surface font-semibold">$7 444</td>
+<td class="py-space-sm px-space-sm">
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-code text-[10px] text-on-surface-variant">hybrid</span>
+</td>
+<td class="py-space-sm px-space-sm text-on-surface-variant">Warszawa</td>
+<td class="py-space-sm px-space-sm text-center">
+<span class="px-1.5 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-code text-[10px] font-bold">5d</span>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-wrap gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">Test Automation</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-primary font-label-code text-[10px]">TypeScript</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">SQL</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-code text-[10px]">BigQuery</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Bottom Pagination & Terminal Telemetry -->
+<div class="px-space-md py-space-sm bg-surface-container-low flex flex-col sm:flex-row items-center justify-between gap-space-sm font-label-code text-label-code text-on-surface-variant">
+<div class="flex items-center gap-space-md">
+<span>Показано 1–12 із 897 записів</span>
+<div class="flex items-center gap-space-xs text-outline">
+<span>Вилучено дублів: 1087</span>
+<span>(136 URL + 951 за змістом)</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1 rounded bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors disabled:opacity-40" disabled="">
+            ← Попередня
+          </button>
+<div class="flex items-center gap-1 px-space-xs">
+<button class="w-6 h-6 rounded bg-primary text-on-primary font-bold flex items-center justify-center">1</button>
+<button class="w-6 h-6 rounded hover:bg-surface-container flex items-center justify-center">2</button>
+<button class="w-6 h-6 rounded hover:bg-surface-container flex items-center justify-center">3</button>
+<span class="px-1 text-outline">...</span>
+<button class="w-6 h-6 rounded hover:bg-surface-container flex items-center justify-center">75</button>
+</div>
+<button class="px-space-sm py-1 rounded bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors">
+            Наступна →
+          </button>
+</div>
+</div>
+</div>
+</div>
+</div></main><footer class="w-full bg-surface-container-lowest py-space-lg shadow-[0_-1px_6px_rgba(0,0,0,0.2)]"><div class="w-full px-margin flex flex-col md:flex-row items-center justify-between gap-space-sm font-label-code text-label-code text-on-surface-variant"><div>QA Jobs Monitor Telemetry Daemon • v2.6.4-prod • Worker Node #01 Active</div><div class="flex items-center gap-space-md"><span class="text-secondary flex items-center gap-space-2xs"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Scrapers Online: DOU, Djinni, Robota.ua, LinkedIn</span><span>Кеш оновлено: 17:43:04</span></div></div></footer></body></html>

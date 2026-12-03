@@ -1,0 +1,68 @@
+{
+  "id": "content-creator",
+  "order": 4,
+  "name": "✍️ Content Creator",
+  "color": "#f59e0b",
+  "description": "Content Creator / Technical Writer / Copywriter в IT",
+  "keywords": [
+    "content creator", "content writer", "content manager",
+    "technical writer", "copywriter", "content strategist",
+    "social media manager", "content marketing",
+    "ux writer", "documentation writer",
+    "контент менеджер", "копірайтер", "контент-менеджер",
+    "content manager", "copywriter", "specjalista ds. treści"
+  ],
+  "sourceOverrides": {
+    "djinni": [
+      { "type": "text", "keywords": "Content+Creator" },
+      { "type": "text", "keywords": "Technical+Writer" },
+      { "type": "text", "keywords": "Copywriter" }
+    ],
+    "dou": [
+      "https://jobs.dou.ua/vacancies/?search=Technical+Writer&remote",
+      "https://jobs.dou.ua/vacancies/?search=Content+Manager&remote",
+      "https://jobs.dou.ua/vacancies/?search=копірайтер&remote"
+    ],
+    "nofluffjobs": [
+      "keyword%3Dcontent+creator",
+      "keyword%3Dtechnical+writer",
+      "keyword%3Dcopywriter"
+    ]
+  },
+  "titleMustMatch": [
+    "content", "writer", "copywriter", "editor", "blogger",
+    "content creator", "ux writer", "technical writer",
+    "контент", "копірайтер"
+  ],
+  "salaryExpectation": { "minUsd": 1500, "goodUsd": 2500, "dreamUsd": 4000 },
+  "titlePreferred": [
+    "senior content", "content lead", "content manager",
+    "technical writer", "ux writer", "content strategist"
+  ],
+  "preferred": [
+    "saas", "fintech", "tech", "software", "it company",
+    "remote", "b2b", "english", "international",
+    "seo", "social media", "blog", "documentation"
+  ],
+  "skillsHave": [
+    "english", "writing", "editing", "seo", "wordpress",
+    "google analytics", "social media", "content strategy",
+    "notion", "figma", "canva",
+    "agile", "scrum", "jira", "confluence",
+    "copywriting", "proofreading"
+  ],
+  "skillsMissing": [
+    "python developer", "java developer", "selenium", "docker",
+    "kubernetes", "embedded", "fpga",
+    "data scientist", "ml engineer"
+  ],
+  "wrongRoles": [
+    "backend developer", "frontend developer", "devops",
+    "data engineer", "data scientist",
+    "automation engineer", "qa engineer",
+    "junior", "stażysta", "intern"
+  ],
+  "automationThreshold": 99,
+  "automationTools": [],
+  "defaultMinusFilters": ["embedded"]
+}

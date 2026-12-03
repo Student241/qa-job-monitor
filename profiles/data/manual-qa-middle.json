@@ -1,0 +1,63 @@
+{
+  "id": "manual-qa-middle",
+  "order": 2,
+  "name": "🔎 Middle Manual QA",
+  "color": "#3b82f6",
+  "description": "Middle manual QA, 2-4 роки, Remote/Hybrid",
+  "keywords": [
+    "qa engineer", "manual qa", "quality assurance", "tester",
+    "тестувальник", "tester oprogramowania", "tester manualny",
+    "test engineer", "inżynier testów"
+  ],
+  "sourceOverrides": {
+    "djinni": [
+      { "type": "category", "primary_keyword": "QA+Engineer" },
+      { "type": "text", "keywords": "QA+Engineer" },
+      { "type": "text", "keywords": "Manual+Tester" }
+    ],
+    "dou": [
+      "https://jobs.dou.ua/vacancies/?category=QA&exp=1-3&remote",
+      "https://jobs.dou.ua/vacancies/?category=QA&exp=3-5&remote",
+      "https://jobs.dou.ua/vacancies/?search=QA+Engineer&remote"
+    ],
+    "nofluffjobs": ["category%3Dtesting"]
+  },
+  "titleMustMatch": [
+    "qa", "qc", "quality", "tester", "testing",
+    "тестувальник", "тестировщик", "tester oprogramowania",
+    "inżynier testów", "kontrola jakości", "zapewnienie jakości", "quality control"
+  ],
+  "salaryExpectation": { "minUsd": 1500, "goodUsd": 2500, "dreamUsd": 4000 },
+  "titlePreferred": [
+    "middle qa", "qa engineer", "manual qa", "manual tester", "tester",
+    "quality assurance", "quality engineer"
+  ],
+  "preferred": [
+    "fintech", "banking", "saas", "e-commerce",
+    "remote", "b2b", "hybrid",
+    "agile", "scrum", "english"
+  ],
+  "skillsHave": [
+    "manual", "functional", "regression", "smoke", "exploratory",
+    "test case", "test plan", "bug report",
+    "jira", "confluence", "testrail", "git", "sql", "postman"
+  ],
+  "skillsMissing": [
+    "python developer", "javascript developer", "java developer",
+    "react developer", "angular developer", "backend developer",
+    "docker", "kubernetes", "terraform", "embedded", "fpga"
+  ],
+  "wrongRoles": [
+    "automation engineer", "sdet", "developer in test",
+    "devops engineer", "backend developer", "frontend developer",
+    "data engineer", "data scientist", "ml engineer",
+    "junior qa", "stażysta", "intern", "trainee"
+  ],
+  "automationThreshold": 3,
+  "automationTools": [
+    "selenium", "cypress", "playwright", "webdriverio", "appium",
+    "robot framework", "katalon", "testcomplete", "ranorex",
+    "pytest", "junit", "testng", "k6", "jmeter", "gatling"
+  ],
+  "defaultMinusFilters": ["embedded"]
+}
